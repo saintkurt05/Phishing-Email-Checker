@@ -2,7 +2,9 @@
 
 Checks a saved email (`.eml`) for signs of phishing and explains each one in plain language, with extra attention to scams common in the Philippines.
 
-It runs on your own computer, as a command-line tool or a small web page. It never opens the links or attachments in the email.
+**[Try it online](https://check-before-you-click.streamlit.app)**. The online version sends the emails you upload to a Streamlit server, so try it with the built-in samples and do not upload anything private.
+
+You can also run it on your own computer, as a command-line tool or a small web page. It never opens the links or attachments in the email.
 
 ![Diagram of the five steps: an email file goes through the header and authentication parser, the link and content analyzer and the risk scorer, and ends as a report in the terminal or browser.](docs/assets/pipeline.svg)
 

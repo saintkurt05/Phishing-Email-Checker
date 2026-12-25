@@ -1,4 +1,5 @@
 # Everything needed for the CLI, the web UI and the tests.
 rich>=13
-streamlit>=1.39
+# Newer Streamlit versions change the page structure that ui/styles.css relies on.
+streamlit>=1.39,<1.51
 pytest>=8

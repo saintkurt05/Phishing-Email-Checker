@@ -13,8 +13,8 @@ keywords = ["phishing", "email", "security", "philippines", "streamlit"]
 dependencies = ["rich>=13"]
 
 [project.optional-dependencies]
-ui = ["streamlit>=1.39"]
-dev = ["pytest>=8", "streamlit>=1.39"]
+ui = ["streamlit>=1.39,<1.51"]
+dev = ["pytest>=8", "streamlit>=1.39,<1.51"]
 
 [project.scripts]
 phishing-checker = "phishing_checker.cli:main"
