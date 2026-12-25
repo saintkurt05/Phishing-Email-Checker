@@ -23,6 +23,7 @@
 .stApp h3 { font-size: 1.15rem; }
 [data-testid="stCaptionContainer"], [data-testid="stCaptionContainer"] p { color: var(--muted); opacity: 1; }
 #report, #samples, #how { scroll-margin-top: 1.5rem; }
+#top { scroll-margin-top: 7rem; }  /* keeps the menu clear of the Streamlit toolbar */
 
 /* Focus is always visible */
 .stApp a:focus-visible, .stApp button:focus-visible, .stApp summary:focus-visible {
