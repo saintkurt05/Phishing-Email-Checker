@@ -395,7 +395,9 @@ def on_clear() -> None:
 
 
 @st.cache_data(show_spinner=False)
-def page_css() -> str:
+def page_css(modified: float) -> str:
+    """Cached. `modified` reloads the design when a stylesheet or drawing changes."""
+
     def data_uri(name: str) -> str:
         encoded = base64.b64encode((UI_DIR / "art" / f"{name}.svg").read_bytes()).decode()
         return f'url("data:image/svg+xml;base64,{encoded}")'
@@ -721,7 +723,8 @@ def render_report(report: AnalysisReport, query: str) -> None:
 
 def main() -> None:
     st.set_page_config(page_title="Phishing Email Checker", layout="wide")
-    st.markdown(page_css(), unsafe_allow_html=True)
+    modified = max(path.stat().st_mtime for path in UI_DIR.rglob("*") if path.is_file())
+    st.markdown(page_css(modified), unsafe_allow_html=True)
     active = st.session_state.get(ACTIVE_KEY)
     report, problem = analyze_active(active) if active else (None, "")
     query = st.session_state.get(SEARCH_KEY, "").strip()
