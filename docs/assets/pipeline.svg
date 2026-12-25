@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 372" width="880" height="372" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">How the Phishing Email Checker works</title>
+  <desc id="desc">Five steps from left to right: an .eml email file, the header and authentication parser, the link and content analyzer, the risk scorer, and a report in the command line or the Streamlit web page.</desc>
+  <rect width="880" height="372" rx="14" fill="#f4f6fa"/>
+  <text x="21" y="40" font-size="20" fill="#0f172a" font-weight="700">From email file to plain-language report</text>
+  <text x="21" y="64" font-size="14.5" fill="#475569">Every step runs on your own computer. Links are read as text and never opened.</text>
+  <rect x="21" y="88" width="150" height="260" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <g transform="translate(35 104)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M0 3h34v24H0z M0 3l17 14L34 3"/></g>
+  <circle cx="147" cy="118" r="13" fill="#1d4ed8"/>
+  <text x="147" y="123" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+  <text x="33" y="164" font-size="16" fill="#0f172a" font-weight="700">Email file</text>
+  <text x="33" y="184" font-size="16" fill="#0f172a" font-weight="700">(.eml)</text>
+  <text x="33" y="216" font-size="14" fill="#334155">You save the</text>
+  <text x="33" y="237" font-size="14" fill="#334155">suspicious email</text>
+  <text x="33" y="258" font-size="14" fill="#334155">as a file. It is</text>
+  <text x="33" y="279" font-size="14" fill="#334155">only read, never</text>
+  <text x="33" y="300" font-size="14" fill="#334155">changed.</text>
+  <path d="M171 218h14" stroke="#1d4ed8" stroke-width="2.5"/>
+  <path d="M183 212l10 6l-10 6z" fill="#1d4ed8"/>
+  <rect x="193" y="88" width="150" height="260" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <g transform="translate(207 104)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="17" cy="9" r="7"/><path d="M3 29c1-9 7-12 14-12s13 3 14 12"/></g>
+  <circle cx="319" cy="118" r="13" fill="#1d4ed8"/>
+  <text x="319" y="123" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+  <text x="205" y="164" font-size="16" fill="#0f172a" font-weight="700">Header &amp; Auth</text>
+  <text x="205" y="184" font-size="16" fill="#0f172a" font-weight="700">Parser</text>
+  <text x="205" y="216" font-size="14" fill="#334155">Who really sent</text>
+  <text x="205" y="237" font-size="14" fill="#334155">it? Looks at From,</text>
+  <text x="205" y="258" font-size="14" fill="#334155">Reply-To, the</text>
+  <text x="205" y="279" font-size="14" fill="#334155">route it took, and</text>
+  <text x="205" y="300" font-size="14" fill="#334155">SPF, DKIM, DMARC.</text>
+  <path d="M343 218h14" stroke="#1d4ed8" stroke-width="2.5"/>
+  <path d="M355 212l10 6l-10 6z" fill="#1d4ed8"/>
+  <rect x="365" y="88" width="150" height="260" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <g transform="translate(379 104)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="14" cy="13" r="10"/><path d="M21 20l11 10"/></g>
+  <circle cx="491" cy="118" r="13" fill="#1d4ed8"/>
+  <text x="491" y="123" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+  <text x="377" y="164" font-size="16" fill="#0f172a" font-weight="700">Link &amp; Content</text>
+  <text x="377" y="184" font-size="16" fill="#0f172a" font-weight="700">Analyzer</text>
+  <text x="377" y="216" font-size="14" fill="#334155">Where do links</text>
+  <text x="377" y="237" font-size="14" fill="#334155">really go? Does it</text>
+  <text x="377" y="258" font-size="14" fill="#334155">rush or scare you?</text>
+  <text x="377" y="279" font-size="14" fill="#334155">Are attached files</text>
+  <text x="377" y="300" font-size="14" fill="#334155">risky?</text>
+  <path d="M515 218h14" stroke="#1d4ed8" stroke-width="2.5"/>
+  <path d="M527 212l10 6l-10 6z" fill="#1d4ed8"/>
+  <rect x="537" y="88" width="150" height="260" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <g transform="translate(551 104)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M2 26a15 15 0 0 1 30 0 M17 26l8-10"/></g>
+  <circle cx="663" cy="118" r="13" fill="#1d4ed8"/>
+  <text x="663" y="123" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+  <text x="549" y="164" font-size="16" fill="#0f172a" font-weight="700">Risk Scorer</text>
+  <path d="M687 218h14" stroke="#1d4ed8" stroke-width="2.5"/>
+  <path d="M699 212l10 6l-10 6z" fill="#1d4ed8"/>
+  <rect x="709" y="88" width="150" height="260" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <g transform="translate(723 104)" fill="none" stroke="#1d4ed8" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 1h17l8 8v21H5z M11 13h13 M11 19h13 M11 25h8"/></g>
+  <circle cx="835" cy="118" r="13" fill="#1d4ed8"/>
+  <text x="835" y="123" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+  <text x="721" y="164" font-size="16" fill="#0f172a" font-weight="700">Report</text>
+  <text x="549" y="194" font-size="14" fill="#334155">Adds up points,</text>
+  <text x="549" y="214" font-size="14" fill="#334155">from 0 to 100.</text>
+  <rect x="549" y="230" width="126" height="30" rx="6" fill="#dcfce7"/>
+  <text x="559" y="250" font-size="14" fill="#14532d" font-weight="700">Low</text>
+  <text x="667" y="250" font-size="14" fill="#14532d" text-anchor="end">0-24</text>
+  <rect x="549" y="266" width="126" height="30" rx="6" fill="#fef3c7"/>
+  <text x="559" y="286" font-size="14" fill="#78350f" font-weight="700">Medium</text>
+  <text x="667" y="286" font-size="14" fill="#78350f" text-anchor="end">25-59</text>
+  <rect x="549" y="302" width="126" height="30" rx="6" fill="#fee2e2"/>
+  <text x="559" y="322" font-size="14" fill="#7f1d1d" font-weight="700">High</text>
+  <text x="667" y="322" font-size="14" fill="#7f1d1d" text-anchor="end">60-100</text>
+  <text x="721" y="194" font-size="14" fill="#334155">Says what was</text>
+  <text x="721" y="214" font-size="14" fill="#334155">found and why.</text>
+  <rect x="721" y="230" width="126" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="731" y="250" font-size="14" fill="#1e3a8a" font-weight="700">CLI</text>
+  <text x="731" y="269" font-size="14" fill="#1e3a8a">in the terminal</text>
+  <rect x="721" y="284" width="126" height="48" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+  <text x="731" y="304" font-size="14" fill="#1e3a8a" font-weight="700">Streamlit</text>
+  <text x="731" y="323" font-size="14" fill="#1e3a8a">in the browser</text>
+</svg>

@@ -1,0 +1,39 @@
+Return-Path: <news@shop.example.com>
+Received: from mail.shop.example.com (mail.shop.example.com [192.0.2.25]) by mx.example.org with ESMTPS id SAMPLE05; Wed, 18 Nov 2026 10:00:03 +0800
+Authentication-Results: mx.example.org; spf=pass smtp.mailfrom=shop.example.com; dkim=pass header.d=shop.example.com; dmarc=pass header.from=shop.example.com
+From: "Sample Coffee Shop" <news@shop.example.com>
+To: Sample Reader <reader@example.org>
+Subject: November news from Sample Coffee Shop
+Date: Wed, 18 Nov 2026 10:00:00 +0800
+Message-ID: <sample-05@shop.example.com>
+List-Unsubscribe: <https://shop.example.com/unsubscribe>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Harmless training fixture. Not a real message.
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="sample05"
+
+--sample05
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi Sample Reader,
+
+Our new Benguet roast is on the shelf this month. We also wrote a short
+guide to brewing it at home:
+
+https://shop.example.com/brewing-guide
+
+You get this newsletter because you signed up in our store.
+Unsubscribe: https://shop.example.com/unsubscribe
+--sample05
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Hi Sample Reader,</p>
+<p>Our new Benguet roast is on the shelf this month. We also wrote a
+<a href="https://shop.example.com/brewing-guide">short guide to brewing it at home</a>.</p>
+<p>You get this newsletter because you signed up in our store.
+<a href="https://shop.example.com/unsubscribe">Unsubscribe</a></p>
+</body></html>
+--sample05--

@@ -1,0 +1,37 @@
+[
+  {
+    "file": "01_gcash_verification.eml",
+    "title": "Fake GCash account verification",
+    "description": "Claims your GCash account will be suspended and asks for your MPIN and OTP. The link text shows the real site, but the link goes somewhere else.",
+    "expected_level": "High",
+    "expected_flags": ["display_name_spoof", "lookalike_sender_domain", "reply_to_mismatch", "return_path_mismatch", "received_helo_mismatch", "spf_fail", "dkim_none", "dmarc_fail", "link_text_mismatch", "lookalike_domain", "suspicious_tld", "insecure_http", "urgency_language", "threat_language", "credential_request", "generic_greeting"]
+  },
+  {
+    "file": "02_bank_security_alert.eml",
+    "title": "Fake BDO security alert",
+    "description": "Warns of an unauthorized login. The link goes to a bare number address instead of the bank's site, and a web page is attached.",
+    "expected_level": "High",
+    "expected_flags": ["display_name_spoof", "lookalike_sender_domain", "received_helo_mismatch", "spf_softfail", "dkim_fail", "dmarc_fail", "link_text_mismatch", "ip_url", "threat_language", "credential_request", "html_attachment"]
+  },
+  {
+    "file": "03_maya_promo.eml",
+    "title": "Fake Maya cashback promo",
+    "description": "Says you won cashback, then asks for your password and OTP before you can claim it.",
+    "expected_level": "High",
+    "expected_flags": ["display_name_spoof", "lookalike_sender_domain", "reply_to_mismatch", "received_no_reverse_dns", "spf_softfail", "dkim_none", "dmarc_fail", "lookalike_domain", "suspicious_tld", "insecure_http", "reward_bait", "credential_request", "generic_greeting"]
+  },
+  {
+    "file": "04_parcel_delivery.eml",
+    "title": "Fake parcel delivery notice",
+    "description": "Asks for a small fee to release a parcel. The attached \"waybill\" has a program's file name made to look like a PDF.",
+    "expected_level": "High",
+    "expected_flags": ["display_name_spoof", "lookalike_sender_domain", "reply_to_mismatch", "received_no_reverse_dns", "received_time_anomaly", "spf_none", "dkim_none", "dmarc_none", "lookalike_domain", "suspicious_tld", "urgency_language", "payment_request", "generic_greeting", "dangerous_attachment", "double_extension"]
+  },
+  {
+    "file": "05_legitimate_newsletter.eml",
+    "title": "Legitimate shop newsletter",
+    "description": "A normal newsletter from a made-up shop, included for contrast. It passes every check.",
+    "expected_level": "Low",
+    "expected_flags": []
+  }
+]

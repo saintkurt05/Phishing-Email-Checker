@@ -1,0 +1,5 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 220'><ellipse cx='104' cy='209' rx='66' ry='8' fill='#0B2A1C' opacity='.16'/>
+<path d='M100 26l66 24v58c0 48-28 80-66 98-38-18-66-50-66-98V50z' fill='#22302A'/><path d='M100 40l53 19v49c0 40-22 66-53 82z' fill='#DCEFE6'/><path d='M100 40L47 59v49c0 40 22 66 53 82z' fill='#F7FBF9'/>
+<g fill='#1E6F4A'><path d='M100 84l38 19v7H62v-7z'/><rect x='68' y='115' width='9' height='26'/><rect x='86' y='115' width='9' height='26'/><rect x='105' y='115' width='9' height='26'/><rect x='123' y='115' width='9' height='26'/><rect x='62' y='145' width='76' height='9' rx='2'/></g>
+<circle cx='150' cy='172' r='25' fill='#B42318' stroke='#fff' stroke-width='5'/><path d='M150 160v14M150 182v.1' stroke='#fff' stroke-width='6' stroke-linecap='round'/>
+<path d='M132 0V74a15 15 0 0 1-30 0v-8' fill='none' stroke='#8C9A94' stroke-width='6' stroke-linecap='round'/><path d='M102 62l-8 13h15z' fill='#8C9A94'/></svg>

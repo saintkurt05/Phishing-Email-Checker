@@ -1,0 +1,34 @@
+Return-Path: <notice@lbc-parcel.invalid>
+Received: from relay.example.net (relay.example.net [192.0.2.10]) by mx.example.com with ESMTP id SAMPLE04B; Mon, 16 Nov 2026 08:00:00 +0800
+Received: from mail.lbc-parcel.invalid (unknown [198.51.100.23]) by relay.example.net with ESMTP id SAMPLE04A; Mon, 16 Nov 2026 13:20:00 +0800
+Authentication-Results: mx.example.com; spf=none smtp.mailfrom=lbc-parcel.invalid; dkim=none; dmarc=none header.from=lbc-parcel.invalid
+From: "LBC Express Delivery" <notice@lbc-parcel.invalid>
+Reply-To: <fees@parcel-release.invalid>
+To: Sample Reader <reader@example.org>
+Subject: Final notice: your parcel is on hold
+Date: Mon, 16 Nov 2026 08:00:00 +0800
+Message-ID: <sample-04@lbc-parcel.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Harmless training fixture. Not a real message.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sample04"
+
+--sample04
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Customer,
+
+Your parcel is on hold. Pay the delivery fee of PHP 50 within 24 hours
+or it will be returned to the sender.
+
+Pay here: http://lbc-parcel.invalid/pay
+
+Open the attached waybill for details.
+--sample04
+Content-Type: application/octet-stream; name="waybill.pdf.exe"
+Content-Disposition: attachment; filename="waybill.pdf.exe"
+Content-Transfer-Encoding: base64
+
+SGFybWxlc3MgcGxhaW4gdGV4dCBmb3IgYSB0cmFpbmluZyBzYW1wbGUuIFRoaXMgaXMgbm90IGEgcHJvZ3JhbS4K
+--sample04--

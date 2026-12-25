@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "phishing-email-checker"
+version = "0.1.0"
+description = "Checks .eml files for phishing red flags and explains them in plain language."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+keywords = ["phishing", "email", "security", "philippines", "streamlit"]
+dependencies = ["rich>=13"]
+
+[project.optional-dependencies]
+ui = ["streamlit>=1.39"]
+dev = ["pytest>=8", "streamlit>=1.39"]
+
+[project.scripts]
+phishing-checker = "phishing_checker.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+phishing_checker = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

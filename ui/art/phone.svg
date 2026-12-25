@@ -1,0 +1,7 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 200 220'><ellipse cx='104' cy='209' rx='66' ry='8' fill='#0B2A1C' opacity='.16'/>
+<rect x='50' y='28' width='100' height='180' rx='18' fill='#22302A'/><rect x='58' y='40' width='84' height='156' rx='9' fill='#F7FBF9'/>
+<rect x='58' y='40' width='84' height='46' rx='9' fill='#DCEFE6'/><circle cx='78' cy='63' r='11' fill='#1E6F4A'/><path d='M73 63l4 4 7-8' fill='none' stroke='#fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/>
+<rect x='68' y='100' width='64' height='7' rx='3.5' fill='#C9D3CE'/><rect x='68' y='114' width='44' height='7' rx='3.5' fill='#C9D3CE'/>
+<rect x='68' y='132' width='64' height='22' rx='7' fill='#fff' stroke='#A9B8B1' stroke-width='2'/><g fill='#22302A'><circle cx='80' cy='143' r='3.4'/><circle cx='92' cy='143' r='3.4'/><circle cx='104' cy='143' r='3.4'/><circle cx='116' cy='143' r='3.4'/></g>
+<rect x='68' y='164' width='64' height='20' rx='10' fill='#B42318'/><rect x='84' y='171' width='32' height='6' rx='3' fill='#fff'/>
+<path d='M132 0V74a15 15 0 0 1-30 0v-8' fill='none' stroke='#8C9A94' stroke-width='6' stroke-linecap='round'/><path d='M102 62l-8 13h15z' fill='#8C9A94'/></svg>

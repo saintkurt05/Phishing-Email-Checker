@@ -1,0 +1,38 @@
+Return-Path: <bounce@bulk-sender.invalid>
+Received: from mail.gcash-verify.invalid (host7.example.net [203.0.113.7]) by mx.example.com with ESMTP id SAMPLE01; Thu, 5 Nov 2026 09:14:02 +0800
+Authentication-Results: mx.example.com; spf=fail smtp.mailfrom=bulk-sender.invalid; dkim=none; dmarc=fail header.from=gcash-verify.invalid
+From: "GCash Support" <support@gcash-verify.invalid>
+Reply-To: <accounts@helpdesk-reply.invalid>
+To: Sample Reader <reader@example.org>
+Subject: URGENT: Your GCash account will be suspended today
+Date: Thu, 5 Nov 2026 09:14:00 +0800
+Message-ID: <sample-01@gcash-verify.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Harmless training fixture. Not a real message.
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="sample01"
+
+--sample01
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Customer,
+
+Ang iyong GCash account ay masu-suspend within 24 hours.
+Verify your account immediately: http://gcash-verify.invalid/login
+
+Enter your MPIN and OTP to keep your account active.
+
+GCash Support
+--sample01
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Dear Customer,</p>
+<p>Ang iyong GCash account ay masu-suspend within 24 hours. Verify your account immediately:</p>
+<p><a href="http://gcash-verify.invalid/login">https://www.gcash.com/verify</a></p>
+<p>Enter your MPIN and OTP to keep your account active.</p>
+<p>GCash Support</p>
+</body></html>
+--sample01--

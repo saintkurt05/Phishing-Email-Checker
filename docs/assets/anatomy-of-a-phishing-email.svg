@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 752" width="880" height="752" role="img" aria-labelledby="title desc" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif">
+  <title id="title">Anatomy of a phishing email</title>
+  <desc id="desc">A made-up email pretending to be from GCash, with six numbered red flags: a spoofed sender, a Reply-To address that does not match, failed SPF, DKIM and DMARC checks, urgent wording, a disguised link, and a risky attachment.</desc>
+  <rect width="880" height="752" rx="14" fill="#f4f6fa"/>
+  <text x="24" y="40" font-size="20" fill="#0f172a" font-weight="700">Anatomy of a phishing email</text>
+  <text x="24" y="64" font-size="14.5" fill="#475569">A made-up example. Six places where red flags hide, from top to bottom.</text>
+  <rect x="24" y="84" width="460" height="632" rx="12" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="40" y="122" font-size="18" fill="#0f172a" font-weight="700">Verify your GCash account now</text>
+  <path d="M24 422h460" stroke="#cbd5e1" stroke-width="1.5"/>
+  <rect x="40" y="148" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 182H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="182" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="142" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="182" r="14" fill="#b91c1c"/>
+  <text x="546" y="187" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">1</text>
+  <text x="572" y="166" font-size="16" fill="#0f172a" font-weight="700">Spoofed sender</text>
+  <text x="572" y="189" font-size="14" fill="#334155">The name says GCash. The address</text>
+  <text x="572" y="209" font-size="14" fill="#334155">after it is not GCash's own.</text>
+  <rect x="40" y="244" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 278H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="278" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="238" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="278" r="14" fill="#b91c1c"/>
+  <text x="546" y="283" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">2</text>
+  <text x="572" y="262" font-size="16" fill="#0f172a" font-weight="700">Replies go elsewhere</text>
+  <text x="572" y="285" font-size="14" fill="#334155">Your answer would reach a</text>
+  <text x="572" y="305" font-size="14" fill="#334155">different address, the scammer's.</text>
+  <rect x="40" y="340" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 374H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="374" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="334" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="374" r="14" fill="#b91c1c"/>
+  <text x="546" y="379" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">3</text>
+  <text x="572" y="358" font-size="16" fill="#0f172a" font-weight="700">Failed identity checks</text>
+  <text x="572" y="381" font-size="14" fill="#334155">SPF, DKIM and DMARC test if the</text>
+  <text x="572" y="401" font-size="14" fill="#334155">sender is genuine. These failed.</text>
+  <rect x="40" y="436" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 470H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="470" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="430" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="470" r="14" fill="#b91c1c"/>
+  <text x="546" y="475" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">4</text>
+  <text x="572" y="454" font-size="16" fill="#0f172a" font-weight="700">Urgent or scary wording</text>
+  <text x="572" y="477" font-size="14" fill="#334155">Deadlines and threats push you to</text>
+  <text x="572" y="497" font-size="14" fill="#334155">act before you stop to think.</text>
+  <rect x="40" y="532" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 566H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="566" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="526" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="566" r="14" fill="#b91c1c"/>
+  <text x="546" y="571" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">5</text>
+  <text x="572" y="550" font-size="16" fill="#0f172a" font-weight="700">Disguised link</text>
+  <text x="572" y="573" font-size="14" fill="#334155">The text shows one address, but a</text>
+  <text x="572" y="593" font-size="14" fill="#334155">click opens a different one.</text>
+  <rect x="40" y="628" width="428" height="68" rx="8" fill="#fff1f2" stroke="#e11d48" stroke-width="1.5"/>
+  <path d="M468 662H524" stroke="#b91c1c" stroke-width="2"/>
+  <circle cx="468" cy="662" r="4.5" fill="#b91c1c"/>
+  <rect x="524" y="622" width="332" height="80" rx="10" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <circle cx="546" cy="662" r="14" fill="#b91c1c"/>
+  <text x="546" y="667" font-size="15" fill="#ffffff" font-weight="700" text-anchor="middle">6</text>
+  <text x="572" y="646" font-size="16" fill="#0f172a" font-weight="700">Risky attachment</text>
+  <text x="572" y="669" font-size="14" fill="#334155">It looks like a PDF, but .exe</text>
+  <text x="572" y="689" font-size="14" fill="#334155">means it runs as a program.</text>
+  <text x="54" y="176" font-size="14.5" fill="#0f172a" font-weight="700">From: GCash Support</text>
+  <text x="54" y="199" font-size="14.5" fill="#334155">alerts@gcash-verify.invalid</text>
+  <text x="54" y="272" font-size="14.5" fill="#0f172a" font-weight="700">Reply-To:</text>
+  <text x="54" y="295" font-size="14.5" fill="#334155">claims.desk@mail-helper.invalid</text>
+  <text x="54" y="364" font-size="14.5" fill="#0f172a" font-weight="700">Checks by your mail provider (usually hidden):</text>
+  <rect x="54" y="375" width="106" height="26" rx="13" fill="#b91c1c"/>
+  <text x="107" y="393" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">SPF: fail</text>
+  <rect x="170" y="375" width="106" height="26" rx="13" fill="#b91c1c"/>
+  <text x="223" y="393" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">DKIM: fail</text>
+  <rect x="286" y="375" width="106" height="26" rx="13" fill="#b91c1c"/>
+  <text x="339" y="393" font-size="14" fill="#ffffff" font-weight="700" text-anchor="middle">DMARC: fail</text>
+  <text x="54" y="464" font-size="14.5" fill="#0f172a" font-weight="700">Your wallet will be suspended in 24 hours!</text>
+  <text x="54" y="487" font-size="14.5" fill="#334155">Verify now or you will lose your balance.</text>
+  <text x="54" y="560" font-size="14.5" fill="#1d4ed8" text-decoration="underline">https://gcash.invalid/verify</text>
+  <text x="54" y="583" font-size="14.5" fill="#b91c1c" font-weight="600">Really opens: http://account-check.invalid/login</text>
+  <path d="M56 644h17l9 9v27H56z M73 644v9h9" fill="#ffffff" stroke="#475569" stroke-width="2" stroke-linejoin="round"/>
+  <text x="96" y="658" font-size="14.5" fill="#0f172a" font-weight="700">GCash_Form.pdf.exe</text>
+  <text x="96" y="679" font-size="14.5" fill="#334155">Attachment</text>
+</svg>

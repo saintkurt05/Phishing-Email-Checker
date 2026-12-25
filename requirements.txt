@@ -1,0 +1,4 @@
+# Everything needed for the CLI, the web UI and the tests.
+rich>=13
+streamlit>=1.39
+pytest>=8

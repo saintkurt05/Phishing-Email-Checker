@@ -1,0 +1,30 @@
+Return-Path: <alerts@bdo-secure.invalid>
+Received: from mail.bdo-secure.invalid (host44.example.net [198.51.100.44]) by mx.example.com with ESMTP id SAMPLE02; Tue, 10 Nov 2026 14:30:05 +0800
+Authentication-Results: mx.example.com; spf=softfail smtp.mailfrom=bdo-secure.invalid; dkim=fail header.d=bdo-secure.invalid; dmarc=fail header.from=bdo-secure.invalid
+From: "BDO Security Team" <alerts@bdo-secure.invalid>
+To: Sample Reader <reader@example.org>
+Subject: Security alert: unauthorized login to your BDO account
+Date: Tue, 10 Nov 2026 14:30:00 +0800
+Message-ID: <sample-02@bdo-secure.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Harmless training fixture. Not a real message.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="sample02"
+
+--sample02
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Dear Valued Client,</p>
+<p>We found an unauthorized login. Your account will be locked unless you act now.</p>
+<p><a href="http://192.0.2.44/login">https://www.bdo.com.ph/secure</a></p>
+<p>Confirm your password and card number on the page, or open the attached form.</p>
+</body></html>
+--sample02
+Content-Type: text/html; charset="utf-8"; name="BDO_Account_Form.html"
+Content-Disposition: attachment; filename="BDO_Account_Form.html"
+Content-Transfer-Encoding: 8bit
+
+<html><body><p>Harmless placeholder for a training sample. There is no form here.</p></body></html>
+--sample02--

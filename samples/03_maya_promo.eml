@@ -1,0 +1,25 @@
+Return-Path: <promo@maya-cashback.invalid>
+Received: from promo.maya-cashback.invalid (unknown [203.0.113.90]) by mx.example.com with ESMTP id SAMPLE03; Fri, 13 Nov 2026 18:05:09 +0800
+Authentication-Results: mx.example.com; spf=softfail smtp.mailfrom=maya-cashback.invalid; dkim=none; dmarc=fail header.from=maya-cashback.invalid
+From: "Maya Rewards" <promo@maya-cashback.invalid>
+Reply-To: <claims@prize-desk.invalid>
+To: Sample Reader <reader@example.org>
+Subject: =?utf-8?Q?Congratulations!_You_won_=E2=82=B15,000_Maya_cashback?=
+Date: Fri, 13 Nov 2026 18:05:00 +0800
+Message-ID: <sample-03@maya-cashback.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Harmless training fixture. Not a real message.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Customer,
+
+Congratulations! You won ₱5,000 cashback in the Maya promo.
+Claim your prize before it expires today:
+
+http://maya-cashback.invalid/claim
+
+Enter your password and OTP to receive the reward.
+
+Maya Rewards

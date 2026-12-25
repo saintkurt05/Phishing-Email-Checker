@@ -1,0 +1,16 @@
+# The design is a white page, so the light theme is fixed. Colors for our own parts are in
+# ui/styles.css.
+[theme]
+base = "light"
+primaryColor = "#1e6f4a"
+textColor = "#26302c"
+
+[browser]
+gatherUsageStats = false
+
+[server]
+maxUploadSize = 25
+enableStaticServing = true  # serves the bundled font in static/
+
+[client]
+toolbarMode = "viewer"
