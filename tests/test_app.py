@@ -268,3 +268,7 @@ def test_export_choice(choice: str, labels: List[str]) -> None:
     at = open_sample(SAMPLES[0])
     at.selectbox(key=app.EXPORT_KEY).select(choice).run()
     assert [b.proto.label for b in at.get("download_button")] == labels
+
+
+def test_upload_box_warns_about_private_emails() -> None:
+    assert "Do not upload emails with private information" in html_of(new_app().run())

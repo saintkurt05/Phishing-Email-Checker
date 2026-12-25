@@ -94,6 +94,8 @@
 
 /* ---------- Hero ---------- */
 .st-key-hero { margin-top: 1.25rem; }
+.pc-notice { display: flex; gap: .5rem; align-items: flex-start; margin: 0; font-size: .875rem; line-height: 1.45; color: var(--ink); }
+.pc-notice .pc-i { flex: none; margin-top: .15rem; color: var(--medium); }
 .pc-hero { text-align: right; }
 .stApp .pc-hero h1 {
   margin: 0; padding: 0; font-size: clamp(2.4rem, 5.4vw, 4rem); line-height: 1; font-weight: 700;

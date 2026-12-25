@@ -489,6 +489,10 @@ def render_hero() -> None:
                 on_change=on_upload,
                 label_visibility="collapsed",
             )
+            st.html(
+                f'<p class="pc-notice">{icon("medium")}<span><strong>Do not upload emails with '
+                "private information.</strong> Files are sent to the server running this app.</span></p>"
+            )
         right.html(
             '<div class="pc-hero"><h1>Check before <br>you click</h1>'
             "<p>Get a risk level, the warning signs in plain words, and what to do next. "
