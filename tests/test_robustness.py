@@ -32,6 +32,8 @@ def test_hostile_input_finishes_quickly(data: bytes) -> None:
 
 
 def test_links_before_an_unclosed_tag_are_still_found() -> None:
-    report = analyze_bytes(HTML + b'<a href="https://shop.example.com/x">Shop</a> <!-- ok --> 1 < 2')
+    report = analyze_bytes(
+        HTML + b'<a href="https://shop.example.com/x">Shop</a> <!-- ok --> 1 < 2'
+    )
     assert [link.url for link in report.email.links] == ["https://shop.example.com/x"]
     assert "1 < 2" in report.email.visible_text

@@ -1,0 +1,27 @@
+Return-Path: <py-users-bounces@lists.example.org>
+Received: from lists.example.org (lists.example.org [198.51.100.30]) by mx.example.net with ESMTPS id MAIL13; Sun, 15 Nov 2026 22:17:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=lists.example.org; dkim=fail header.d=dev.example.com; dmarc=fail header.from=dev.example.com
+From: "Paolo Halimbawa" <paolo@dev.example.com>
+Reply-To: <py-users@lists.example.org>
+To: py-users@lists.example.org
+Subject: [py-users] Reading large CSV files
+Date: Sun, 15 Nov 2026 22:17:00 +0800
+Message-ID: <202611152217.13@dev.example.com>
+List-Id: Python users <py-users.lists.example.org>
+List-Post: <mailto:py-users@lists.example.org>
+Precedence: list
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi everyone,
+
+What do you use to read a 4 GB CSV file without running out of memory? I tried
+reading it in chunks but it is slow.
+
+Paolo
+_______________________________________________
+py-users mailing list
+https://lists.example.org/mailman/listinfo/py-users

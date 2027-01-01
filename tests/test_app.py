@@ -11,6 +11,7 @@ from typing import List
 import pytest
 
 pytest.importorskip("streamlit")
+from streamlit.delta_generator import DeltaGenerator  # noqa: E402
 from streamlit.testing.v1 import AppTest  # noqa: E402
 
 import app  # noqa: E402
@@ -27,7 +28,7 @@ ROOT = Path(__file__).resolve().parent.parent
 SAMPLES = json.loads((ROOT / "samples" / "manifest.json").read_text(encoding="utf-8"))
 
 SCRIPT = "<script>alert(1)</script>"
-QUOTE_BREAK = "\" onmouseover=\"alert(1)\" x='"
+QUOTE_BREAK = '" onmouseover="alert(1)" x=\''
 MARKDOWN = "[click me](http://evil.invalid/a) ![x](http://evil.invalid/p.png)"
 HOSTILE = [SCRIPT, QUOTE_BREAK, MARKDOWN, "<img src=x onerror=alert(1)>"]
 
@@ -77,7 +78,9 @@ def assert_inert(markup: str) -> None:
     parsed = TagCollector()
     parsed.feed(markup)
     assert not {"script", "img", "outside link", "iframe", "form"} & set(parsed.tags)
-    assert not [name for name in parsed.attributes if name.startswith("on") or name in ("href", "src")]
+    assert not [
+        name for name in parsed.attributes if name.startswith("on") or name in ("href", "src")
+    ]
     assert not re.search(r"https?://\w", markup)  # every address is defanged
 
 
@@ -155,7 +158,7 @@ def test_helpers_escape_hostile_text(text: str) -> None:
 
 def test_hostile_email_is_inert_on_the_page() -> None:
     mail = (
-        f"From: \"{SCRIPT}\" <a@evil.invalid>\nTo: b@example.com\nSubject: {MARKDOWN} {SCRIPT}\n"
+        f'From: "{SCRIPT}" <a@evil.invalid>\nTo: b@example.com\nSubject: {MARKDOWN} {SCRIPT}\n'
         "Authentication-Results: mx.example.com; spf=<img>; dkim=none\n"
         "Content-Type: text/html\n\n"
         f"<p>{MARKDOWN}</p><a href='http://evil.invalid/\"><script>x</script>'>hi</a>"
@@ -272,3 +275,41 @@ def test_export_choice(choice: str, labels: List[str]) -> None:
 
 def test_upload_box_warns_about_private_emails() -> None:
     assert "Do not upload emails with private information" in html_of(new_app().run())
+
+
+def test_language_switch_translates_the_page_and_the_report() -> None:
+    at = open_sample(SAMPLES[0])
+    english = html_of(at)
+    at.radio(key=app.LANG_KEY).set_value("tl").run()
+    assert not at.exception
+    filipino = html_of(at)
+    assert "What to do now" in english
+    assert "What to do now" not in filipino
+    assert "Mataas" in filipino
+    assert flag_cards(at) == english.count("pc-title")
+    assert_inert(filipino)
+
+
+def test_redact_switch_changes_the_downloads(monkeypatch) -> None:
+    leaked: List[bool] = []
+    mail = (
+        b'From: a@example.com\nTo: "Juana Halimbawa" <juana.sample@example.net>\n'
+        b"Subject: For Juana Halimbawa\n\nDear Juana Halimbawa, hello."
+    )
+    report = analyze_bytes(mail)
+
+    def capture(self: object, label: str, data: object, **kwargs: object) -> bool:
+        leaked.append("Juana" in str(data))
+        return False
+
+    monkeypatch.setattr(DeltaGenerator, "download_button", capture)
+    app.render_downloads(report, app.BOTH_FORMATS, False)
+    app.render_downloads(report, app.BOTH_FORMATS, True)
+    assert leaked == [True, True, False, False]
+
+
+def test_redact_toggle_works_on_the_page() -> None:
+    at = open_sample(SAMPLES[0])
+    at.toggle(key=app.REDACT_KEY).set_value(True).run()
+    assert not at.exception
+    assert at.session_state[app.REDACT_KEY] is True

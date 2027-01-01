@@ -6,6 +6,8 @@ dist/
 .venv/
 venv/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .coverage
 htmlcov/
 .streamlit/secrets.toml
@@ -18,4 +20,6 @@ reports/
 
 # Real emails may contain personal data: only the synthetic samples are tracked
 *.eml
+*.msg
 !samples/*.eml
+!tests/corpus/*.eml

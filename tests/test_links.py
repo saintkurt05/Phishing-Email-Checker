@@ -96,7 +96,9 @@ def test_insecure_http(flag_ids):
     assert "insecure_http" not in flag_ids(text="See https://shop.example.com/x")
 
 
-@pytest.mark.parametrize("href", ["javascript:void(0)", "data:text/plain,hello", "JavaScript:void(0)"])
+@pytest.mark.parametrize(
+    "href", ["javascript:fetch('x')", "data:text/plain,hello", "JavaScript:fetch('x')"]
+)
 def test_dangerous_scheme(flag_ids, href):
     assert "dangerous_scheme" in flag_ids(**_anchor(href))
 
@@ -111,3 +113,42 @@ def test_repeated_problem_gives_one_flag_with_grouped_evidence(analyze):
     flags = [f for f in report.flags if f.id == "ip_url"]
     assert len(flags) == 1
     assert len(flags[0].evidence) == 2
+
+
+@pytest.mark.parametrize("href", ["javascript:void(0)", "javascript:;", "javascript:"])
+def test_script_link_that_does_nothing_is_ignored(flag_ids, href):
+    """Web pages use these as placeholders for buttons."""
+    assert flag_ids(text=None, html=f'<p>Hi</p><a href="{href}">Menu</a>') == {}
+
+
+@pytest.mark.parametrize(
+    "href",
+    ["javascript:void(0);alert(1)", "javascript:fetch('x')", "JavaScript:alert(1)", "vbscript:x"],
+)
+def test_link_that_runs_code_is_critical(analyze, href):
+    report = analyze(text=None, html=f'<p>Hi</p><a href="{href}">Open</a>')
+    assert next(f for f in report.flags if f.id == "dangerous_scheme").critical
+    assert report.level.value == "High"
+
+
+# --- pages that anyone can make ---
+
+FREE_PAGES = [
+    "https://docs.google.com/forms/d/e/SAMPLE-NOT-A-REAL-FORM/viewform",
+    "https://forms.gle/-sample-not-real-",
+    "https://sample_not_real.pages.dev/",
+]
+
+
+@pytest.mark.parametrize("url", FREE_PAGES)
+def test_free_page_that_asks_for_secrets(analyze, url):
+    report = analyze(text=f"Your account will be suspended. Enter your password here: {url}")
+    assert report.has_flag("abused_hosting")
+    link = report.email.links[0]
+    assert "abused_hosting" in link.reason_ids
+    assert len(link.reasons) == len(link.reason_ids)
+
+
+@pytest.mark.parametrize("url", FREE_PAGES)
+def test_free_page_in_an_ordinary_email(flag_ids, url):
+    assert flag_ids(text=f"Please answer our class survey: {url}") == {}

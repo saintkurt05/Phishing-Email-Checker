@@ -1,0 +1,20 @@
+Return-Path: <bounce@bp-alerts.invalid>
+Received: from mta3.bp-alerts.invalid (mta3.bp-alerts.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL18; Wed, 18 Nov 2026 20:44:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=bp-alerts.invalid; dkim=none; dmarc=none header.from=bp-alerts.invalid
+From: "BPI Online" <notice@bp-alerts.invalid>
+To: Sample Reader <reader@example.net>
+Subject: New device signed in to your account
+Date: Wed, 18 Nov 2026 20:44:00 +0800
+Message-ID: <202611182044.18@bp-alerts.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>A new device signed in to your BPI Online account on November 18 at 8:39 PM.</p>
+<p>If this was not you, sign in below to remove the device.</p>
+<p><a href="https://sample_not_real.pages.dev/">Review sign-in</a></p>
+<p>Bank of the Philippine Islands</p>
+</body></html>

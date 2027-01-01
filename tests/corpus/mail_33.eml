@@ -1,0 +1,22 @@
+Return-Path: <bounce@sendout77.invalid>
+Received: from mta.sendout77.invalid (mta.sendout77.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL33; Fri, 27 Nov 2026 19:30:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=sendout77.invalid; dkim=none; dmarc=fail header.from=globe-points.invalid
+From: "Globe Rewards" <rewards@globe-points.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Your 8,450 points expire tonight
+Date: Fri, 27 Nov 2026 19:30:00 +0800
+Message-ID: <202611271930.33@globe-points.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear subscriber,
+
+Your 8,450 Globe Rewards points will expire tonight. Redeem them now for a
+phone, earbuds or a power bank:
+
+https://globe-points.invalid/redeem
+
+A delivery fee of PHP 29 applies. Have your card ready.

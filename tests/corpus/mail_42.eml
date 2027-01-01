@@ -1,0 +1,20 @@
+Return-Path: <joy@dailytask-jobs.invalid>
+Received: from mail.dailytask-jobs.invalid (mail.dailytask-jobs.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL42; Fri, 04 Dec 2026 21:10:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=dailytask-jobs.invalid; dkim=pass header.d=dailytask-jobs.invalid; dmarc=pass header.from=dailytask-jobs.invalid
+From: "HR Joy" <joy@dailytask-jobs.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Part-time online job, PHP 3,500 per day
+Date: Fri, 04 Dec 2026 21:10:00 +0800
+Message-ID: <202612042110.42@dailytask-jobs.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi po! Nakita namin ang resume mo online.
+
+Naghahanap kami ng part-time na mag-like ng mga video. Kikita ka ng PHP 3,500
+kada araw, kahit nasa bahay lang. Walang experience na kailangan.
+
+Message mo lang si Ma'am Joy sa Telegram: @sample_not_real_joy

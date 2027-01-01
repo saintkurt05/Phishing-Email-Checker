@@ -1,0 +1,23 @@
+Return-Path: <bounces+448812-reader=example.net@em4412.mailer.example.org>
+Received: from o1.em4412.mailer.example.org (o1.em4412.mailer.example.org [198.51.100.44]) by mx.example.net with ESMTPS id MAIL05; Tue, 10 Nov 2026 09:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=em4412.mailer.example.org; dkim=pass header.d=mailer.example.org; dmarc=none header.from=alingnena.example.com
+From: "Tindahan ni Aling Nena" <orders@alingnena.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Free PHP 100 voucher inside, claim it today
+Date: Tue, 10 Nov 2026 09:00:00 +0800
+Message-ID: <202611100900.05@alingnena.example.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Hi Sample,</p>
+<p>Thank you for your first order! Here is a free PHP 100 voucher for your next one:
+<b>SALAMAT100</b></p>
+<p><a href="https://em4412.mailer.example.org/ls/click?upn=u001.8Jq2">
+Claim voucher</a></p>
+<p>Valid until November 30. Minimum spend of PHP 500.</p>
+<p><a href="https://em4412.mailer.example.org/wf/unsubscribe?upn=u001">Unsubscribe</a></p>
+</body></html>

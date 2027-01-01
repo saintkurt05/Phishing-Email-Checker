@@ -1,0 +1,26 @@
+Return-Path: <billing@isla-packaging.invalid>
+Received: from mail.isla-packaging.invalid (mail.isla-packaging.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL09; Thu, 12 Nov 2026 09:05:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=isla-packaging.invalid; dkim=pass header.d=isla-packaging.invalid; dmarc=pass header.from=isla-packaging.invalid
+From: "Teresa Kunwari" <billing@isla-packaging.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Change of remittance details
+Date: Thu, 12 Nov 2026 09:05:00 +0800
+Message-ID: <202611120905.09@isla-packaging.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hello,
+
+Our company is moving to a new bank this month. For the pending October
+balance, please remit to the new account below instead of the old one.
+
+Account name: Isla Packaging (sample)
+Account number: 0000-0000-00
+
+Please send me the deposit slip once done so I can update our records.
+
+Best regards,
+Teresa

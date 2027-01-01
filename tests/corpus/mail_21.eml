@@ -1,0 +1,21 @@
+Return-Path: <tracking@parcel-hold.invalid>
+Received: from mail.parcel-hold.invalid (mail.parcel-hold.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL21; Fri, 20 Nov 2026 09:33:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=parcel-hold.invalid; dkim=none; dmarc=none header.from=parcel-hold.invalid
+From: "LBC Express" <tracking@parcel-hold.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Parcel on hold: address incomplete
+Date: Fri, 20 Nov 2026 09:33:00 +0800
+Message-ID: <202611200933.21@parcel-hold.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Hi Ma'am/Sir,</p>
+<p>Hindi po namin na-deliver ang inyong parcel dahil kulang ang address.
+Please update your address and pay the PHP 45 redelivery fee.</p>
+<p><a href="https://parcel-hold.invalid/ph/redeliver">Update address</a></p>
+<p>The parcel will be returned to the sender after 2 days.</p>
+</body></html>

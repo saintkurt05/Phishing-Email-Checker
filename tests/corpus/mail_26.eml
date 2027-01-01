@@ -1,0 +1,21 @@
+Return-Path: <care@accountcare-ph.invalid>
+Received: from mail.accountcare-ph.invalid (mail.accountcare-ph.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL26; Tue, 24 Nov 2026 10:50:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=accountcare-ph.invalid; dkim=pass header.d=accountcare-ph.invalid; dmarc=pass header.from=accountcare-ph.invalid
+From: "Customer Care" <care@accountcare-ph.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Update your records
+Date: Tue, 24 Nov 2026 10:50:00 +0800
+Message-ID: <202611241050.26@accountcare-ph.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Good day,</p>
+<p>We are updating the records of all Landbank depositors. Please check that your
+contact details are correct.</p>
+<p><a href="https://www.landbаnk.invalid/records">www.landbank.com</a></p>
+<p>Thank you for banking with us.</p>
+</body></html>

@@ -1,0 +1,33 @@
+Return-Path: <payments@clearledger.invalid>
+Received: from out.clearledger.invalid (out.clearledger.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL06; Tue, 10 Nov 2026 16:21:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=clearledger.invalid; dkim=pass header.d=clearledger.invalid; dmarc=pass header.from=clearledger.invalid
+From: "Payments Desk" <payments@clearledger.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Proof of payment
+Date: Tue, 10 Nov 2026 16:21:00 +0800
+Message-ID: <202611101621.06@clearledger.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix06"
+
+--mix06
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi,
+
+Payment has been sent. The receipt is attached for your records.
+
+Thank you.
+--mix06
+Content-Type: application/pdf; name="receipt.pdf"
+Content-Disposition: attachment; filename="receipt.pdf"
+Content-Transfer-Encoding: base64
+
+TVoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAABUaGlzIGlzIGhhcm1sZXNzIHRlc3QgdGV4dCwgbm90IGEgcHJvZ3JhbS4A
+AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAA
+--mix06--

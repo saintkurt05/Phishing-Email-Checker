@@ -1,0 +1,27 @@
+Return-Path: <elena@science.example.com>
+Received: from forward.alumni.example.org (forward.alumni.example.org [198.51.100.12]) by mx.example.net with ESMTPS id MAIL12; Sat, 14 Nov 2026 19:22:03 +0800
+Authentication-Results: mx.example.net; spf=fail smtp.mailfrom=science.example.com; dkim=fail header.d=science.example.com; dmarc=fail header.from=science.example.com; arc=pass (i=1 spf=pass dkim=pass dmarc=pass)
+Received: from mail.science.example.com (mail.science.example.com [192.0.2.90]) by mx.alumni.example.org with ESMTPS id FWD1; Sat, 14 Nov 2026 19:22:01 +0800
+From: "Dr. Elena Halimbawa" <elena@science.example.com>
+To: Sample Reader <reader@alumni.example.org>
+Subject: Notes from Saturday's talk
+Date: Sat, 14 Nov 2026 19:22:00 +0800
+Message-ID: <202611141922.12@science.example.com>
+ARC-Seal: i=1; a=rsa-sha256; t=1794655320; cv=none; d=alumni.example.org; s=arc; b=U0FNUExF
+ARC-Message-Signature: i=1; a=rsa-sha256; c=relaxed/relaxed; d=alumni.example.org; s=arc; h=from:to:subject:date; bh=U0FNUExF; b=U0FNUExF
+ARC-Authentication-Results: i=1; mx.alumni.example.org; spf=pass smtp.mailfrom=science.example.com; dkim=pass header.d=science.example.com; dmarc=pass header.from=science.example.com
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi all,
+
+Thank you for coming on Saturday. My slides are here:
+https://science.example.com/talks/reef-survey
+
+Elena
+
+--
+Forwarded by the alumni mail service

@@ -1,0 +1,22 @@
+Return-Path: <rewards@shopee-raffle.invalid>
+Received: from send.shopee-raffle.invalid (send.shopee-raffle.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL38; Tue, 01 Dec 2026 12:12:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=shopee-raffle.invalid; dkim=pass header.d=shopee-raffle.invalid; dmarc=pass header.from=shopee-raffle.invalid
+From: "Shopee Rewards PH" <rewards@shopee-raffle.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Congrats! Ikaw ang napili sa 12.12 raffle
+Date: Tue, 01 Dec 2026 12:12:00 +0800
+Message-ID: <202612011212.38@shopee-raffle.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Congrats ka-Shopee!
+
+Nanalo ka ng PHP 20,000 at bagong cellphone sa aming 12.12 raffle. Para makuha
+ang premyo, magbayad lang ng PHP 150 na processing fee dito:
+
+https://shopee-raffle.invalid/claim
+
+Hanggang ngayong gabi na lang ito!

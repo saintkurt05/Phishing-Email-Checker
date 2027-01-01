@@ -1,0 +1,22 @@
+Return-Path: <helpdesk@campus-support.invalid>
+Received: from relay.campus-support.invalid (relay.campus-support.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL16; Tue, 17 Nov 2026 13:15:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=campus-support.invalid; dkim=pass header.d=campus-support.invalid; dmarc=pass header.from=campus-support.invalid
+From: "IT Helpdesk" <helpdesk@campus-support.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Mailbox storage is 98% full
+Date: Tue, 17 Nov 2026 13:15:00 +0800
+Message-ID: <202611171315.16@campus-support.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear user,
+
+Your mailbox has reached its storage limit. You will not be able to receive new
+messages. Fill in the form with your email and password to add more space:
+
+https://docs.google.com/forms/d/e/SAMPLE-NOT-A-REAL-FORM/viewform
+
+IT Helpdesk

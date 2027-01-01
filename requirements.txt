@@ -1,5 +1,9 @@
-# Everything needed for the CLI, the web UI and the tests.
+# For the web page, including Streamlit Community Cloud. Same limits as pyproject.toml.
+# Left out on purpose: the "msg" extra (Outlook files) and the "dev" tools. The README has the
+# commands that install them.
 rich>=13
 # Newer Streamlit versions change the page structure that ui/styles.css relies on.
 streamlit>=1.39,<1.51
-pytest>=8
+# QR codes in images
+zxing-cpp>=2.2
+Pillow>=10.3

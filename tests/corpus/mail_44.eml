@@ -1,0 +1,23 @@
+Return-Path: <billing@nf-account.invalid>
+Received: from mail.nf-account.invalid (mail.nf-account.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL44; Mon, 07 Dec 2026 06:58:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=nf-account.invalid; dkim=pass header.d=nf-account.invalid; dmarc=none header.from=nf-account.invalid
+From: "Netflix" <billing@nf-account.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Payment declined
+Date: Mon, 07 Dec 2026 06:58:00 +0800
+Message-ID: <202612070658.44@nf-account.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>We could not process your last payment. Update your details to keep watching.</p>
+<form action="https://nf-account.invalid/update" method="post">
+<p>Email <input type="email" name="email"></p>
+<p>Password <input type="password" name="password"></p>
+<p>Card number <input type="text" name="card_number"></p>
+<p><button type="submit">Update</button></p>
+</form>
+</body></html>

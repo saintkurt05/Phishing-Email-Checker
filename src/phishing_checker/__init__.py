@@ -2,9 +2,10 @@
 
 from __future__ import annotations
 
-__version__ = "0.1.0"
+__version__ = "2.0.0"
 
 from .analyzer import analyze_bytes, analyze_file
+from .i18n import localize_report
 from .models import (
     Address,
     AnalysisReport,
@@ -12,12 +13,13 @@ from .models import (
     AuthResults,
     Category,
     LinkInfo,
+    MissingDependencyError,
     ParsedEmail,
     RedFlag,
     RiskLevel,
     Severity,
 )
-from .report import defang, to_json, to_markdown
+from .report import defang, redact_report, to_json, to_markdown
 
 __all__ = [
     "Address",
@@ -26,6 +28,7 @@ __all__ = [
     "AuthResults",
     "Category",
     "LinkInfo",
+    "MissingDependencyError",
     "ParsedEmail",
     "RedFlag",
     "RiskLevel",
@@ -33,6 +36,8 @@ __all__ = [
     "analyze_bytes",
     "analyze_file",
     "defang",
+    "localize_report",
+    "redact_report",
     "to_json",
     "to_markdown",
 ]

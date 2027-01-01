@@ -1,0 +1,19 @@
+Return-Path: <no-reply@vm-relay.invalid>
+Received: from mail.vm-relay.invalid (mail.vm-relay.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL37; Mon, 30 Nov 2026 10:04:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=vm-relay.invalid; dkim=pass header.d=vm-relay.invalid; dmarc=pass header.from=vm-relay.invalid
+From: "Voicemail" <no-reply@vm-relay.invalid>
+To: Sample Reader <reader@example.net>
+Subject: You have 1 new voice message (0:42)
+Date: Mon, 30 Nov 2026 10:04:00 +0800
+Message-ID: <202611301004.37@vm-relay.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>You received a voice message.</p>
+<p>Length: 42 seconds<br>Received: November 30, 10:02 AM</p>
+<p><a href="https://vm-relay.invalid/play?m=10042">Play message</a></p>
+</body></html>
