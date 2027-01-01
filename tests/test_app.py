@@ -202,15 +202,29 @@ def test_carousel_reaches_every_sample() -> None:
 @pytest.mark.parametrize(
     "files, featured, expected",
     [
+        ("abcde", "a", "abcd"),
         ("abcde", "b", "abcd"),
-        ("abcde", "a", "eabc"),
-        ("abc", "a", "cab"),
-        ("ab", "a", "ba"),
+        ("abcde", "d", "abcd"),
+        ("abcde", "e", "bcde"),
+        ("abc", "a", "abc"),
         ("a", "a", "a"),
     ],
 )
 def test_carousel_window(files: str, featured: str, expected: str) -> None:
     assert "".join(app.carousel_window(list(files), featured)) == expected
+
+
+def test_arrow_moves_the_featured_card_to_the_next_box() -> None:
+    def boxes(at: AppTest) -> list:
+        bodies = [h.proto.body for h in at.get("html")]
+        return ["pc-front" in b for b in bodies if "pc-front" in b or "pc-side" in b]
+
+    at = new_app().run()
+    before = boxes(at).index(True)
+    at.button(key="next").click().run()
+    assert boxes(at).index(True) == before + 1
+    at.button(key="prev").click().run()
+    assert boxes(at).index(True) == before
 
 
 @pytest.mark.parametrize("sample", SAMPLES, ids=lambda s: s["file"])

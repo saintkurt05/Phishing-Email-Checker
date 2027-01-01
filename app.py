@@ -365,11 +365,12 @@ def art_for(sample: Dict[str, Any]) -> str:
 
 
 def carousel_window(files: List[str], featured: str) -> List[str]:
-    """Up to four files in order around the ring, with the featured one second."""
-    at = files.index(featured)
-    if len(files) == 1:
-        return [featured]
-    return [files[(at + step) % len(files)] for step in range(-1, min(len(files), 4) - 1)]
+    """Up to four files in their own order. They stay put, so the featured card moves along them.
+
+    The row slides only when the featured one would fall off its end.
+    """
+    start = max(0, files.index(featured) - 3)
+    return files[start : start + 4]
 
 
 # ---------- Search ----------
