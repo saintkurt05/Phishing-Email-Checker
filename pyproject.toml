@@ -16,7 +16,12 @@ dependencies = ["rich>=13"]
 # Newer Streamlit versions change the page structure that ui/styles.css relies on.
 ui = ["streamlit>=1.39,<1.51"]
 # Reads QR codes in images. Older Pillow releases have known memory bugs in image decoding.
-qr = ["zxing-cpp>=2.2", "Pillow>=10.3"]
+# zxing-cpp 3 has no ready-made builds for Python 3.9.
+qr = [
+    "zxing-cpp>=2.2; python_version >= '3.10'",
+    "zxing-cpp>=2.2,<3; python_version < '3.10'",
+    "Pillow>=10.3",
+]
 # Reads Outlook .msg files.
 msg = ["extract-msg>=0.48"]
 all = ["phishing-email-checker[ui,qr,msg]"]
