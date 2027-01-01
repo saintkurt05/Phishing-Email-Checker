@@ -747,7 +747,7 @@ def _read_qr_codes(data: bytes, pixel_limit: int) -> Tuple[List[str], int]:
             picture = page
         picture = picture.convert("L")
         picture.thumbnail((2000, 2000))
-        qr_only = zxingcpp.BarcodeFormat.QRCode
+        qr_only: Any = zxingcpp.BarcodeFormat.QRCode  # its type differs between 2.x and 3.x
         found = zxingcpp.read_barcodes(picture, formats=qr_only)
         if not found:  # faint compression noise can hide a clear code; plain black and white helps
             picture = picture.point([0] * 128 + [255] * 128)
