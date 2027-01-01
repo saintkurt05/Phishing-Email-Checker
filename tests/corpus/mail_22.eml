@@ -1,0 +1,28 @@
+Return-Path: <editor@smartliving.example.org>
+Received: from mail.smartliving.example.org (mail.smartliving.example.org [192.0.2.25]) by mx.example.net with ESMTPS id MAIL22; Sat, 21 Nov 2026 08:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=smartliving.example.org; dkim=pass header.d=smartliving.example.org; dmarc=pass header.from=smartliving.example.org
+From: "Smart Living Weekly" <editor@smartliving.example.org>
+To: Sample Reader <reader@example.net>
+Subject: Smart storage ideas and a trip around the globe
+Date: Sat, 21 Nov 2026 08:00:00 +0800
+Message-ID: <202611210800.22@smartliving.example.org>
+List-Unsubscribe: <https://smartliving.example.org/unsubscribe>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Hello Sample,</p>
+<p>Grab a coffee and enjoy this week's stories:</p>
+<ul>
+<li><a href="https://smartliving.example.org/storage">Smart storage for small
+condos</a></li>
+<li><a href="https://smartliving.example.org/globe">Seven markets around the
+globe</a></li>
+<li><a href="https://smartliving.example.org/birds">Spotting the maya bird in
+Manila</a></li>
+</ul>
+<p><a href="https://smartliving.example.org/unsubscribe">Unsubscribe</a></p>
+</body></html>

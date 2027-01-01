@@ -1,0 +1,29 @@
+Return-Path: <scanner@docscan.invalid>
+Received: from mail.docscan.invalid (mail.docscan.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL32; Fri, 27 Nov 2026 11:55:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=docscan.invalid; dkim=none; dmarc=none header.from=docscan.invalid
+From: "Office Scanner" <scanner@docscan.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Scanned document from 3rd floor
+Date: Fri, 27 Nov 2026 11:55:00 +0800
+Message-ID: <202611271155.32@docscan.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix32"
+
+--mix32
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+A document was scanned and sent to you.
+
+Pages: 2
+File: Scan_0093.pdf
+--mix32
+Content-Type: application/octet-stream; name="Scan_0093.pdf.lnk"
+Content-Disposition: attachment; filename="Scan_0093.pdf.lnk"
+Content-Transfer-Encoding: base64
+
+TAAAAAEUAgAAAAAAwAAAAAAAAEYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+AAAAAAAAAAAAAAAAAAAAAAAAAEhhcm1sZXNzIHRlc3QgdGV4dCwgbm90IGEgc2hvcnRjdXQu
+--mix32--

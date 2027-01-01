@@ -2,6 +2,8 @@ from __future__ import annotations
 
 import pytest
 
+from phishing_checker import RiskLevel
+
 NO_DMARC_PASS = "mx.example.com; spf=pass smtp.mailfrom=other.invalid; dkim=pass; dmarc=none"
 
 
@@ -31,9 +33,7 @@ def test_official_or_unrelated_names_are_not_spoofs(flag_ids, from_):
 
 
 def test_display_name_email_mismatch(flag_ids):
-    assert "display_name_email_mismatch" in flag_ids(
-        from_='"help@example.com" <x@other.invalid>'
-    )
+    assert "display_name_email_mismatch" in flag_ids(from_='"help@example.com" <x@other.invalid>')
     assert "display_name_email_mismatch" not in flag_ids(
         from_='"news@shop.example.com" <news@shop.example.com>'
     )
@@ -62,9 +62,7 @@ def test_reply_to_same_organisation(flag_ids, address):
 
 def test_reply_to_on_shared_ph_suffix_is_a_mismatch(flag_ids):
     """Two different .com.ph names share a suffix, not an owner."""
-    assert "reply_to_mismatch" in flag_ids(
-        from_="BDO <x@bdo.com.ph>", reply_to="<x@bpi.com.ph>"
-    )
+    assert "reply_to_mismatch" in flag_ids(from_="BDO <x@bdo.com.ph>", reply_to="<x@bpi.com.ph>")
 
 
 def test_return_path_mismatch(flag_ids):
@@ -124,3 +122,62 @@ def test_missing_sender(flag_ids, from_):
 
 def test_sender_present(flag_ids):
     assert "missing_sender" not in flag_ids()
+
+
+# --- free mailboxes and ordinary words ---
+
+GMAIL_PASS = "mx.example.com; spf=pass; dkim=pass header.d=gmail.com; dmarc=pass"
+
+
+@pytest.mark.parametrize(
+    "from_",
+    [
+        '"BDO Unibank Customer Care" <bdo.care.sample@gmail.com>',
+        '"GCash Support" <gcash.sample@yahoo.com>',
+        '"Smart Rewards" <smart.sample@outlook.com>',
+    ],
+)
+def test_brand_on_a_free_mailbox(analyze, from_):
+    """These pass every technical check, so the name is all there is to go on."""
+    report = analyze(from_=from_, return_path=None, auth=[GMAIL_PASS])
+    flag = next(f for f in report.flags if f.id == "brand_from_free_mail")
+    assert set(flag.params) == {"brand", "domain"}
+    assert not report.has_flag("display_name_spoof")  # one fact, one flag
+    assert report.level is not RiskLevel.LOW
+
+
+@pytest.mark.parametrize(
+    "name",
+    [
+        "Maya Santos",
+        "Maya",
+        "Globe Trotter Club",
+        "Smart Living Weekly",
+        "Grab Bag Crafts",
+        "Around the Globe",
+        "Maya Book Club",
+    ],
+)
+def test_names_that_are_ordinary_words(flag_ids, name):
+    from_ = f'"{name}" <sample.person@gmail.com>'
+    found = flag_ids(from_=from_, return_path=None, auth=[GMAIL_PASS])
+    assert "brand_from_free_mail" not in found
+    assert "display_name_spoof" not in found
+
+
+@pytest.mark.parametrize(
+    "name", ["Maya Customer Support", "Globe Rewards", "Smart Postpaid Billing"]
+)
+def test_same_words_beside_a_company_word(flag_ids, name):
+    assert "display_name_spoof" in flag_ids(from_=f'"{name}" <x@random.invalid>')
+
+
+def test_long_delay_between_servers(flag_ids):
+    hop = (
+        "from a.example.com (a.example.com [192.0.2.1]) by mx.example.com with ESMTP id A; {} "
+        "2026 09:00:00 +0800"
+    )
+    late = [hop.format("Mon, 30 Nov"), hop.format("Thu, 5 Nov")]
+    assert "received_time_gap" in flag_ids(received=late)
+    usual = [hop.format("Fri, 6 Nov"), hop.format("Thu, 5 Nov")]
+    assert "received_time_gap" not in flag_ids(received=usual)

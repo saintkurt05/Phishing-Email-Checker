@@ -1,0 +1,43 @@
+Return-Path: <ramon@delmonte-supplies.invalid>
+Received: from smtp.delmonte-supplies.invalid (smtp.delmonte-supplies.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL08; Wed, 11 Nov 2026 14:40:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=delmonte-supplies.invalid; dkim=pass header.d=delmonte-supplies.invalid; dmarc=pass header.from=delmonte-supplies.invalid
+From: "Ramon Kunwari" <ramon@delmonte-supplies.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Re: Updated price list
+Date: Wed, 11 Nov 2026 14:40:00 +0800
+Message-ID: <202611111440.08@delmonte-supplies.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix08"
+
+--mix08
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi,
+
+Attached is the updated price list you asked for. If the sheet looks empty,
+click Enable Content at the top so the prices load.
+
+Thanks,
+Ramon
+--mix08
+Content-Type: application/vnd.ms-excel.sheet.macroEnabled.12; name="Price_List_Nov2026.xlsm"
+Content-Disposition: attachment; filename="Price_List_Nov2026.xlsm"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAAAABAYV3muHRrYgAAAGIAAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbDw/eG1sIHZl
+cnNpb249IjEuMCI/PjxUeXBlcyB4bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMu
+b3JnL3BhY2thZ2UvMjAwNi9jb250ZW50LXR5cGVzIi8+UEsDBBQAAAAAAABAYV0oUfnZagAAAGoA
+AAALAAAAX3JlbHMvLnJlbHM8P3htbCB2ZXJzaW9uPSIxLjAiPz48UmVsYXRpb25zaGlwcyB4bWxu
+cz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL3BhY2thZ2UvMjAwNi9yZWxhdGlv
+bnNoaXBzIi8+UEsDBBQAAAAAAABAYV3/xZWXJwAAACcAAAAPAAAAeGwvd29ya2Jvb2sueG1sPGRv
+Y3VtZW50Pkhhcm1sZXNzIHRlc3QgdGV4dDwvZG9jdW1lbnQ+UEsDBBQAAAAAAABAYV16xFZbHwAA
+AB8AAAARAAAAeGwvdmJhUHJvamVjdC5iaW5IYXJtbGVzcyB0ZXN0IHRleHQsIG5vdCBhIG1hY3Jv
+UEsBAhQDFAAAAAAAAEBhXea4dGtiAAAAYgAAABMAAAAAAAAAAAAAAIABAAAAAFtDb250ZW50X1R5
+cGVzXS54bWxQSwECFAMUAAAAAAAAQGFdKFH52WoAAABqAAAACwAAAAAAAAAAAAAAgAGTAAAAX3Jl
+bHMvLnJlbHNQSwECFAMUAAAAAAAAQGFd/8WVlycAAAAnAAAADwAAAAAAAAAAAAAAgAEmAQAAeGwv
+d29ya2Jvb2sueG1sUEsBAhQDFAAAAAAAAEBhXXrEVlsfAAAAHwAAABEAAAAAAAAAAAAAAIABegEA
+AHhsL3ZiYVByb2plY3QuYmluUEsFBgAAAAAEAAQA9gAAAMgBAAAAAA==
+--mix08--

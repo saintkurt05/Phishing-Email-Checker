@@ -1,0 +1,21 @@
+Return-Path: <maya.friend.sample.not.real@gmail.com>
+Received: from mail-sor-f50.google.com (mail-sor-f50.google.com [192.0.2.50]) by mx.example.net with ESMTPS id MAIL23; Sun, 22 Nov 2026 21:36:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: "Maya Halimbawa" <maya.friend.sample.not.real@gmail.com>
+To: Sample Reader <reader@example.net>
+Subject: Reunion photos
+Date: Sun, 22 Nov 2026 21:36:00 +0800
+Message-ID: <202611222136.23@gmail.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi!
+
+So good to see everyone last night. I will upload the reunion photos this weekend
+and send you the album. Do you still have the group shot from 2019?
+
+Hugs,
+Maya

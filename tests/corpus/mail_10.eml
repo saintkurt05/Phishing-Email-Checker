@@ -1,0 +1,25 @@
+Return-Path: <advisory@bdo.com.ph>
+Received: from mail.bdo.com.ph (mail.bdo.com.ph [192.0.2.25]) by mx.example.net with ESMTPS id MAIL10; Thu, 12 Nov 2026 15:30:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=bdo.com.ph; dkim=pass header.d=bdo.com.ph; dmarc=pass header.from=bdo.com.ph
+From: "BDO Unibank" <advisory@bdo.com.ph>
+To: Sample Reader <reader@example.net>
+Subject: Beware of phishing emails
+Date: Thu, 12 Nov 2026 15:30:00 +0800
+Message-ID: <202611121530.10@bdo.com.ph>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Dear Client,</p>
+<p>Be careful with emails that tell you to act immediately or lose access to your
+account. These are signs of phishing.</p>
+<ul>
+<li>BDO does not ask for your password, card number, CVV or One-Time PIN.</li>
+<li>Do not click links in emails that ask you to log in.</li>
+<li>Type the address of our website yourself.</li>
+</ul>
+<p>Learn more at <a href="https://www.bdo.com.ph/">www.bdo.com.ph</a>.</p>
+</body></html>

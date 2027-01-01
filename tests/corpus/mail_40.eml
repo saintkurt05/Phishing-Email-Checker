@@ -1,0 +1,23 @@
+Return-Path: <samahan@barangay.example.org>
+Received: from mail.barangay.example.org (mail.barangay.example.org [192.0.2.25]) by mx.example.net with ESMTPS id MAIL40; Wed, 02 Dec 2026 18:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=barangay.example.org; dkim=pass header.d=barangay.example.org; dmarc=pass header.from=barangay.example.org
+From: "Samahan ng Homeowners" <samahan@barangay.example.org>
+To: Sample Reader <reader@example.net>
+Subject: Pulong sa Linggo at buwanang bayad
+Date: Wed, 02 Dec 2026 18:00:00 +0800
+Message-ID: <202612021800.40@barangay.example.org>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Magandang gabi po mga kapitbahay,
+
+May pulong po tayo sa Linggo, ika-6 ng Disyembre, 4 PM sa covered court. Pag-uusapan
+natin ang Christmas party at ang bagong iskedyul ng basura.
+
+Paalala na rin po sa buwanang bayad na PHP 200. Maaaring magbayad kay Aling Rosa sa
+opisina tuwing Sabado. Libre po ang meryenda sa pulong!
+
+Salamat po.

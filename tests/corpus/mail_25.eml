@@ -1,0 +1,22 @@
+Return-Path: <mp2@pagibig-dividend.invalid>
+Received: from mail.pagibig-dividend.invalid (mail.pagibig-dividend.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL25; Mon, 23 Nov 2026 15:08:03 +0800
+Authentication-Results: mx.example.net; spf=none smtp.mailfrom=pagibig-dividend.invalid; dkim=none; dmarc=none header.from=pagibig-dividend.invalid
+From: "Pag-IBIG Fund" <mp2@pagibig-dividend.invalid>
+To: Sample Reader <reader@example.net>
+Subject: MP2 dividend ready for release
+Date: Mon, 23 Nov 2026 15:08:00 +0800
+Message-ID: <202611231508.25@pagibig-dividend.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Member,
+
+Your 2026 MP2 dividend of PHP 18,640.00 is ready for release. Log in and enter
+your MID number and bank details so we can credit the amount:
+
+http://pagibig-dividend.invalid/release
+
+Unclaimed dividends will be forfeited on November 30.

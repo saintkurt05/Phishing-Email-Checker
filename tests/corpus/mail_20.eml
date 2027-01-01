@@ -1,0 +1,25 @@
+Return-Path: <help@gcash-center.invalid>
+Received: from vps12.gcash-center.invalid (unknown [203.0.113.52]) by mx.example.net with ESMTPS id MAIL20; Thu, 19 Nov 2026 18:26:03 +0800
+Authentication-Results: mx.example.net; spf=softfail smtp.mailfrom=gcash-center.invalid; dkim=none; dmarc=fail header.from=gcash-center.invalid
+From: "GCash Help" <help@gcash-center.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Na-lock ang iyong GCash account
+Date: Thu, 19 Nov 2026 18:26:00 +0800
+Message-ID: <202611191826.20@gcash-center.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Mahal naming customer,
+
+Na-lock po ang iyong GCash account dahil sa kahina-hinalang aktibidad. I-verify
+agad ang iyong account sa loob ng 24 oras para hindi ito tuluyang ma-suspend.
+
+I-click ang link: http://gcash-center.invalid/verify
+
+Ihanda ang iyong MPIN at ang OTP na matatanggap mo sa text.
+
+Salamat po,
+GCash Help

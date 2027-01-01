@@ -1,0 +1,21 @@
+Return-Path: <office.desk.sample.not.real@gmail.com>
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com [192.0.2.41]) by mx.example.net with ESMTPS id MAIL11; Fri, 13 Nov 2026 08:47:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: "Engr. Roberto Halimbawa" <office.desk.sample.not.real@gmail.com>
+To: Sample Reader <reader@example.net>
+Subject: Quick favor
+Date: Fri, 13 Nov 2026 08:47:00 +0800
+Message-ID: <202611130847.11@gmail.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Are you at your desk? I am in a meeting and cannot take calls.
+
+I need you to buy five gift cards worth PHP 2,000 each for our clients.
+Scratch the back and send me photos of the codes here. I will reimburse you
+this afternoon. Keep this between us for now, it is a surprise.
+
+Sent from my iPhone

@@ -4,8 +4,8 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "phishing-email-checker"
-version = "0.1.0"
-description = "Checks .eml files for phishing red flags and explains them in plain language."
+version = "2.0.0"
+description = "Checks saved emails for phishing red flags and explains them in plain language."
 readme = "README.md"
 requires-python = ">=3.9"
 license = { text = "MIT" }
@@ -13,8 +13,19 @@ keywords = ["phishing", "email", "security", "philippines", "streamlit"]
 dependencies = ["rich>=13"]
 
 [project.optional-dependencies]
+# Newer Streamlit versions change the page structure that ui/styles.css relies on.
 ui = ["streamlit>=1.39,<1.51"]
-dev = ["pytest>=8", "streamlit>=1.39,<1.51"]
+# Reads QR codes in images. Older Pillow releases have known memory bugs in image decoding.
+# zxing-cpp 3 has no ready-made builds for Python 3.9.
+qr = [
+    "zxing-cpp>=2.2; python_version >= '3.10'",
+    "zxing-cpp>=2.2,<3; python_version < '3.10'",
+    "Pillow>=10.3",
+]
+# Reads Outlook .msg files.
+msg = ["extract-msg>=0.48"]
+all = ["phishing-email-checker[ui,qr,msg]"]
+dev = ["pytest>=8", "ruff>=0.6", "mypy>=1.11"]
 
 [project.scripts]
 phishing-checker = "phishing_checker.cli:main"
@@ -28,3 +39,32 @@ phishing_checker = ["py.typed"]
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 pythonpath = ["src", "."]
+
+[tool.ruff]
+target-version = "py39"
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+# The code keeps typing.List, Dict and Optional while Python 3.9 is supported.
+ignore = ["UP006", "UP007", "UP035", "UP045"]
+
+[tool.ruff.lint.per-file-ignores]
+"app.py" = ["E402"]  # src/ must be on the path before the package can be imported
+# importorskip comes before the imports it guards, and raw email headers do not wrap.
+"tests/*" = ["E402", "E501"]
+
+[tool.mypy]
+# No python_version: each CI job checks against the Python it runs on.
+files = ["src"]
+disallow_untyped_defs = true
+disallow_incomplete_defs = true
+check_untyped_defs = true
+no_implicit_optional = true
+warn_unused_ignores = true
+warn_redundant_casts = true
+warn_return_any = true
+
+[[tool.mypy.overrides]]
+module = ["zxingcpp.*", "extract_msg.*", "PIL.*"]
+ignore_missing_imports = true

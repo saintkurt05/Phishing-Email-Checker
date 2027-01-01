@@ -1,0 +1,34 @@
+Return-Path: <liza@office.example.com>
+Received: from mail.office.example.com (mail.office.example.com [192.0.2.25]) by mx.example.net with ESMTPS id MAIL24; Mon, 23 Nov 2026 09:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=office.example.com; dkim=pass header.d=office.example.com; dmarc=pass header.from=office.example.com
+From: "Liza Halimbawa" <liza@office.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Invitation: Year-end planning, Thu Nov 26, 2 PM
+Date: Mon, 23 Nov 2026 09:00:00 +0800
+Message-ID: <202611230900.24@office.example.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix24"
+
+--mix24
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+You have been invited to Year-end planning.
+
+When: Thursday, November 26, 2 PM to 3 PM
+Where: Meeting Room 2
+--mix24
+Content-Type: text/calendar; name="invite.ics"
+Content-Disposition: attachment; filename="invite.ics"
+Content-Transfer-Encoding: base64
+
+QkVHSU46VkNBTEVOREFSClZFUlNJT046Mi4wClBST0RJRDotLy9FeGFtcGxlIENhbGVuZGFyLy9F
+TgpNRVRIT0Q6UkVRVUVTVApCRUdJTjpWRVZFTlQKVUlEOnBsYW5uaW5nLTIwMjdAb2ZmaWNlLmV4
+YW1wbGUuY29tCkRUU1RBTVA6MjAyNjExMjNUMDEwMDAwWgpEVFNUQVJUOjIwMjYxMTI2VDA2MDAw
+MFoKRFRFTkQ6MjAyNjExMjZUMDcwMDAwWgpTVU1NQVJZOlllYXItZW5kIHBsYW5uaW5nCkxPQ0FU
+SU9OOk1lZXRpbmcgUm9vbSAyCk9SR0FOSVpFUjtDTj1MaXphIEhhbGltYmF3YTptYWlsdG86bGl6
+YUBvZmZpY2UuZXhhbXBsZS5jb20KQVRURU5ERUU7Q049U2FtcGxlIFJlYWRlcjptYWlsdG86cmVh
+ZGVyQGV4YW1wbGUubmV0CkVORDpWRVZFTlQKRU5EOlZDQUxFTkRBUgo=
+--mix24--

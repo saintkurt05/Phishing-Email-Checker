@@ -1,0 +1,20 @@
+Return-Path: <share@docs-online.invalid>
+Received: from mail.docs-online.invalid (mail.docs-online.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL39; Wed, 02 Dec 2026 09:41:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=docs-online.invalid; dkim=pass header.d=docs-online.invalid; dmarc=pass header.from=docs-online.invalid
+From: "Carlo Kunwari via SharePoint" <share@docs-online.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Carlo shared "Salary adjustment 2027" with you
+Date: Wed, 02 Dec 2026 09:41:00 +0800
+Message-ID: <202612020941.39@docs-online.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<p>Carlo Kunwari shared a file with you.</p>
+<p><b>Salary adjustment 2027.xlsx</b></p>
+<p><a href="https://docs-online.invalid/s/8f2kq">Open</a></p>
+<p>This link works only for you.</p>
+</body></html>

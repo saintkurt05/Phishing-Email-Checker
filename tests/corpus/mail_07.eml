@@ -1,0 +1,25 @@
+Return-Path: <noreply@gcash.com>
+Received: from mail.gcash.com (mail.gcash.com [192.0.2.25]) by mx.example.net with ESMTPS id MAIL07; Wed, 11 Nov 2026 10:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=gcash.com; dkim=pass header.d=gcash.com; dmarc=pass header.from=gcash.com
+From: "GCash" <noreply@gcash.com>
+To: Sample Reader <reader@example.net>
+Subject: Never share your MPIN or OTP
+Date: Wed, 11 Nov 2026 10:00:00 +0800
+Message-ID: <202611111000.07@gcash.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi Ka-GCash,
+
+Scammers are sending fake messages that say your account will be suspended.
+
+We will never ask for your MPIN or OTP by call, text or email. Do not share them
+with anyone, even if the person says they are from GCash.
+
+If you get a message like this, report it in the GCash app Help Center.
+
+Stay safe,
+GCash

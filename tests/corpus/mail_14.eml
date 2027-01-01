@@ -1,0 +1,21 @@
+Return-Path: <grace@office.example.com>
+Received: from mail.office.example.com (mail.office.example.com [192.0.2.25]) by mx.example.net with ESMTPS id MAIL14; Mon, 16 Nov 2026 08:30:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=office.example.com; dkim=pass header.d=office.example.com; dmarc=pass header.from=office.example.com
+From: "Grace Halimbawa" <grace@office.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Paalala: DTR ngayong araw
+Date: Mon, 16 Nov 2026 08:30:00 +0800
+Message-ID: <202611160830.14@office.example.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Magandang umaga po sa lahat,
+
+Paki-submit po ng inyong DTR bago mag-5 PM ngayong araw para maisama sa payroll.
+Kung may tanong, puntahan lang ako sa 3rd floor o tumawag sa local 214.
+
+Maraming salamat po,
+Grace

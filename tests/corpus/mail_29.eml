@@ -1,0 +1,22 @@
+Return-Path: <bdo.care.sample.not.real@gmail.com>
+Received: from mail-sor-f65.google.com (mail-sor-f65.google.com [192.0.2.65]) by mx.example.net with ESMTPS id MAIL29; Wed, 25 Nov 2026 17:02:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=gmail.com; dkim=pass header.d=gmail.com; dmarc=pass header.from=gmail.com
+From: "BDO Unibank Customer Care" <bdo.care.sample.not.real@gmail.com>
+To: Sample Reader <reader@example.net>
+Subject: Case number 88120 about your card
+Date: Wed, 25 Nov 2026 17:02:00 +0800
+Message-ID: <202611251702.29@gmail.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Good afternoon,
+
+We noticed a charge of PHP 9,850.00 on your card that looks unusual. To reverse
+it, reply to this email with your full name, birthday, card number and the
+three digits at the back.
+
+Case number: 88120
+BDO Customer Care

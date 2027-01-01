@@ -1,0 +1,23 @@
+Return-Path: <ebill@electric.example.org>
+Received: from mail.electric.example.org (mail.electric.example.org [192.0.2.25]) by mx.example.net with ESMTPS id MAIL35; Sun, 29 Nov 2026 06:30:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=electric.example.org; dkim=pass header.d=electric.example.org; dmarc=pass header.from=electric.example.org
+From: "Sample Electric Cooperative" <ebill@electric.example.org>
+To: Sample Reader <reader@example.net>
+Subject: Your bill is due on December 3
+Date: Sun, 29 Nov 2026 06:30:00 +0800
+Message-ID: <202611290630.35@electric.example.org>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear Customer,
+
+Your November bill is PHP 1,842.50. Please pay on or before December 3 to avoid
+disconnection.
+
+View your bill: https://electric.example.org/bills
+
+You can pay at any of our offices or payment partners. Please disregard this
+notice if you have already paid.

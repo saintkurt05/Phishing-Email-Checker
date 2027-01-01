@@ -20,7 +20,7 @@ def one_line(value: str) -> str:
 
 def reveal_invisible(value: str) -> str:
     """Show direction-changing and zero-width characters instead of letting them act."""
-    return _INVISIBLE.sub(lambda m: "[U+%04X]" % ord(m.group()), value)
+    return _INVISIBLE.sub(lambda m: f"[U+{ord(m.group()):04X}]", value)
 
 
 def has_direction_override(value: str) -> bool:

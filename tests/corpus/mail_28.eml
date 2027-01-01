@@ -1,0 +1,23 @@
+Return-Path: <ana@school.example.org>
+Received: from mail.school.example.org (mail.school.example.org [192.0.2.25]) by mx.example.net with ESMTPS id MAIL28; Wed, 25 Nov 2026 09:20:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=school.example.org; dkim=pass header.d=school.example.org; dmarc=pass header.from=school.example.org
+From: "Prof. Ana Halimbawa" <ana@school.example.org>
+To: Sample Reader <reader@example.net>
+Subject: Short survey for our class
+Date: Wed, 25 Nov 2026 09:20:00 +0800
+Message-ID: <202611250920.28@school.example.org>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Dear class,
+
+Please answer this five-question survey about our field trip by Friday:
+
+https://docs.google.com/forms/d/e/SAMPLE-NOT-A-REAL-FORM/viewform
+
+It takes about three minutes. No names needed.
+
+Prof. Ana

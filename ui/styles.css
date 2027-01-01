@@ -40,6 +40,7 @@
   border-radius: 999px; font-size: .85rem; font-weight: 600; color: #fff; white-space: nowrap;
 }
 .pc-high { background: var(--high); } .pc-medium { background: var(--medium); }
+.pc-critical { background: #7a130b; } .pc-qr { background: var(--ink); }
 .pc-low { background: var(--low); } .pc-neutral, .pc-info { background: var(--neutral); }
 
 .pc-i-shield { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 3l7 3v5c0 5-3 8-7 10-4-2-7-5-7-10V6z'/%3E%3Cpath d='M9 12l2 2 4-4'/%3E%3C/svg%3E"); }
@@ -48,7 +49,20 @@
 .pc-i-low { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8.5 12l2.5 2.5 4.5-5'/%3E%3C/svg%3E"); }
 .pc-i-neutral { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M8 12h8'/%3E%3C/svg%3E"); }
 .pc-i-info { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='9'/%3E%3Cpath d='M12 11v5M12 8v.01'/%3E%3C/svg%3E"); }
+.pc-i-critical { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.4' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M8 3h8l5 5v8l-5 5H8l-5-5V8z'/%3E%3Cpath d='M9 9l6 6M15 9l-6 6'/%3E%3C/svg%3E"); }
+.pc-i-qr { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h2v2M20 14v2M14 20h2M19 19h1v1'/%3E%3C/svg%3E"); }
 .pc-i-search { --pc-i: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='11' cy='11' r='7'/%3E%3Cpath d='M16.5 16.5L21 21'/%3E%3C/svg%3E"); }
+
+/* ---------- Language and redaction ---------- */
+.st-key-tools {
+  flex-flow: row wrap; align-items: center; justify-content: space-between; gap: .25rem 2rem;
+  padding-bottom: .5rem; border-bottom: 1px solid var(--line);
+}
+.st-key-tools > * { width: auto !important; flex: 0 1 auto; }
+.st-key-lang [data-testid="stRadio"] { display: flex; flex-flow: row wrap; align-items: center; gap: 0 1rem; }
+.st-key-lang [data-testid="stRadio"] > label { margin: 0; min-height: 0; }
+.st-key-lang [data-testid="stRadio"] > label p { font-weight: 600; }
+.st-key-redact label { min-height: 44px; align-items: center; }
 
 /* ---------- Navigation ---------- */
 .pc-nav { display: flex; align-items: center; gap: 1.6rem; }
@@ -112,15 +126,16 @@
   height: auto; min-height: 0; padding: .75rem 1rem 1rem; flex-direction: column; align-items: flex-start; gap: .1rem; max-width: 21rem;
 }
 [data-testid="stFileUploaderDropzone"]:hover { border-color: var(--green); }
-[data-testid="stFileUploaderDropzoneInstructions"] > :first-child:not(:last-child) { display: none; }
-[data-testid="stFileUploaderDropzoneInstructions"] :is(small, span) { color: var(--muted); font-size: .85rem; }
+/* Streamlit's own words here are always in English; app.py supplies the translated ones */
+[data-testid="stFileUploaderDropzoneInstructions"] > * { display: none; }
+[data-testid="stFileUploaderDropzoneInstructions"]::after { content: var(--upload-hint); color: var(--muted); font-size: .85rem; }
 [data-testid="stFileUploaderDropzone"] button {
   border: 0; border-bottom: 2px solid var(--ink); border-radius: 0; background: transparent;
   min-height: 40px; padding: .4rem 0 0; font-size: 0; color: var(--ink);
 }
 [data-testid="stFileUploaderDropzone"] button :is(p, span, div) { font-size: 0; }
 [data-testid="stFileUploaderDropzone"] button::after {
-  content: "Upload .eml file"; font: 700 .75rem var(--display); letter-spacing: .17em; text-transform: uppercase;
+  content: var(--upload-button); font: 700 .75rem var(--display); letter-spacing: .17em; text-transform: uppercase;
 }
 [data-testid="stFileUploaderDropzone"] button:hover { color: var(--green); border-color: var(--green); }
 [data-testid="stFileUploaderFile"] { max-width: 21rem; }
@@ -225,6 +240,14 @@
 .pc-badge { font-size: 1.3rem; padding: .4rem 1.1rem .4rem .8rem; }
 .pc-score { margin-left: auto; font-variant-numeric: tabular-nums; }
 .pc-score strong { font: 700 2.4rem/1 var(--display); letter-spacing: -.03em; }
+.pc-critical-box {
+  display: flex; gap: .7rem; margin-top: 1rem; padding: .85rem 1rem; border-radius: 14px;
+  border: 2px solid #7a130b; background: #fff; color: #7a130b;
+}
+.pc-critical-box > .pc-i { width: 1.6rem; height: 1.6rem; }
+.pc-critical-box li { color: var(--ink); }
+.pc-card-critical { box-shadow: inset 0 0 0 2px #7a130b; }
+.pc-card p.pc-critical-note { font-weight: 600; color: #7a130b; }
 .pc-verdict p.pc-summary { font-size: 1.1rem; margin-top: 1rem; }
 .pc-meter { position: relative; display: flex; gap: 3px; margin: 1.4rem 0 .4rem; }
 .pc-meter span { height: 10px; border-radius: 5px; }
@@ -319,7 +342,7 @@
   .st-key-nav [data-testid="stColumn"]:nth-child(2) { order: 0; flex: 1 1 7rem; }
   .pc-flagged { justify-content: flex-start; }
   .pc-mark { width: 2.75rem; height: 2.75rem; font-size: 1.4rem; }
-  .pc-nav { gap: 1rem; } .stApp a.pc-link { letter-spacing: .08em; }
+  .pc-nav { gap: .8rem; } .stApp a.pc-link { letter-spacing: .05em; }
   .pc-verdict, .pc-panel, .pc-card { padding: 1.1rem; }
   .pc-table th { width: 6.5rem; }
 }

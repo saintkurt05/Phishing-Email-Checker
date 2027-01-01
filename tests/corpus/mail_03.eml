@@ -1,0 +1,32 @@
+Return-Path: <accounts@northpoint-trading.invalid>
+Received: from mail.northpoint-trading.invalid (mail.northpoint-trading.invalid [192.0.2.25]) by mx.example.net with ESMTPS id MAIL03; Mon, 09 Nov 2026 10:12:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=northpoint-trading.invalid; dkim=pass header.d=northpoint-trading.invalid; dmarc=pass header.from=northpoint-trading.invalid
+From: "Marites Halimbawa" <accounts@northpoint-trading.invalid>
+To: Sample Reader <reader@example.net>
+Subject: Invoice 20418 for October
+Date: Mon, 09 Nov 2026 10:12:00 +0800
+Message-ID: <202611091012.03@northpoint-trading.invalid>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix03"
+
+--mix03
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Good morning,
+
+Please see attached invoice 20418 for the October delivery. Kindly confirm
+once this is scheduled for payment.
+
+Regards,
+Marites Halimbawa
+Accounts Receivable
+--mix03
+Content-Type: application/octet-stream; name="invoice.pdf.exe"
+Content-Disposition: attachment; filename="invoice.pdf.exe"
+Content-Transfer-Encoding: base64
+
+VGhpcyBpcyBoYXJtbGVzcyB0ZXN0IHRleHQsIG5vdCBhIHByb2dyYW0uCg==
+--mix03--

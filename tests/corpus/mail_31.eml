@@ -1,0 +1,39 @@
+Return-Path: <nico@office.example.com>
+Received: from mail.office.example.com (mail.office.example.com [192.0.2.25]) by mx.example.net with ESMTPS id MAIL31; Thu, 26 Nov 2026 16:05:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=office.example.com; dkim=pass header.d=office.example.com; dmarc=pass header.from=office.example.com
+From: "Nico Halimbawa" <nico@office.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Minutes of the November 25 meeting
+Date: Thu, 26 Nov 2026 16:05:00 +0800
+Message-ID: <202611261605.31@office.example.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix31"
+
+--mix31
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi team,
+
+Attached are the minutes from yesterday. Let me know if I missed anything.
+
+Nico
+--mix31
+Content-Type: application/vnd.openxmlformats-officedocument.wordprocessingml.document; name="Minutes_Nov25.docx"
+Content-Disposition: attachment; filename="Minutes_Nov25.docx"
+Content-Transfer-Encoding: base64
+
+UEsDBBQAAAAAAABAYV3muHRrYgAAAGIAAAATAAAAW0NvbnRlbnRfVHlwZXNdLnhtbDw/eG1sIHZl
+cnNpb249IjEuMCI/PjxUeXBlcyB4bWxucz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMu
+b3JnL3BhY2thZ2UvMjAwNi9jb250ZW50LXR5cGVzIi8+UEsDBBQAAAAAAABAYV0oUfnZagAAAGoA
+AAALAAAAX3JlbHMvLnJlbHM8P3htbCB2ZXJzaW9uPSIxLjAiPz48UmVsYXRpb25zaGlwcyB4bWxu
+cz0iaHR0cDovL3NjaGVtYXMub3BlbnhtbGZvcm1hdHMub3JnL3BhY2thZ2UvMjAwNi9yZWxhdGlv
+bnNoaXBzIi8+UEsDBBQAAAAAAABAYV1Ub+q2IwAAACMAAAARAAAAd29yZC9kb2N1bWVudC54bWw8
+ZG9jdW1lbnQ+U2FtcGxlIG1pbnV0ZXM8L2RvY3VtZW50PlBLAQIUAxQAAAAAAABAYV3muHRrYgAA
+AGIAAAATAAAAAAAAAAAAAACAAQAAAABbQ29udGVudF9UeXBlc10ueG1sUEsBAhQDFAAAAAAAAEBh
+XShR+dlqAAAAagAAAAsAAAAAAAAAAAAAAIABkwAAAF9yZWxzLy5yZWxzUEsBAhQDFAAAAAAAAEBh
+XVRv6rYjAAAAIwAAABEAAAAAAAAAAAAAAIABJgEAAHdvcmQvZG9jdW1lbnQueG1sUEsFBgAAAAAD
+AAMAuQAAAHgBAAAAAA==
+--mix31--

@@ -1,0 +1,43 @@
+Return-Path: <billing@printworks.example.com>
+Received: from mail.printworks.example.com (mail.printworks.example.com [192.0.2.25]) by mx.example.net with ESMTPS id MAIL36; Mon, 30 Nov 2026 09:12:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=printworks.example.com; dkim=pass header.d=printworks.example.com; dmarc=pass header.from=printworks.example.com
+From: "Luzon Print Works" <billing@printworks.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Invoice 3302 for November
+Date: Mon, 30 Nov 2026 09:12:00 +0800
+Message-ID: <202611300912.36@printworks.example.com>
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mix36"
+
+--mix36
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+Hi Sample,
+
+Attached is invoice 3302 for the November flyers, PHP 6,400.00, due on
+December 15. You can pay by bank transfer to the same account as last month.
+
+Thank you for your business.
+
+Carmen Halimbawa
+Luzon Print Works
+--mix36
+Content-Type: application/pdf; name="Invoice_3302.pdf"
+Content-Disposition: attachment; filename="Invoice_3302.pdf"
+Content-Transfer-Encoding: base64
+
+JVBERi0xLjQKMSAwIG9iago8PCAvVHlwZSAvQ2F0YWxvZyAvUGFnZXMgMiAwIFIgPj4KZW5kb2Jq
+CjIgMCBvYmoKPDwgL1R5cGUgL1BhZ2VzIC9LaWRzIFszIDAgUl0gL0NvdW50IDEgPj4KZW5kb2Jq
+CjMgMCBvYmoKPDwgL1R5cGUgL1BhZ2UgL1BhcmVudCAyIDAgUiAvTWVkaWFCb3ggWzAgMCA2MTIg
+NzkyXSAvQ29udGVudHMgNCAwIFIgL1Jlc291cmNlcyA8PCAvRm9udCA8PCAvRjEgNSAwIFIgPj4g
+Pj4gPj4KZW5kb2JqCjQgMCBvYmoKPDwgL0xlbmd0aCA1MCA+PgpzdHJlYW0KQlQgL0YxIDEyIFRm
+IDcyIDcyMCBUZCAoSW52b2ljZSAzMzAyIHNhbXBsZSkgVGogRVQKZW5kc3RyZWFtCmVuZG9iago1
+IDAgb2JqCjw8IC9UeXBlIC9Gb250IC9TdWJ0eXBlIC9UeXBlMSAvQmFzZUZvbnQgL0hlbHZldGlj
+YSA+PgplbmRvYmoKeHJlZgowIDYKMDAwMDAwMDAwMCA2NTUzNSBmIAowMDAwMDAwMDA5IDAwMDAw
+IG4gCjAwMDAwMDAwNTggMDAwMDAgbiAKMDAwMDAwMDExNSAwMDAwMCBuIAowMDAwMDAwMjQxIDAw
+MDAwIG4gCjAwMDAwMDAzNDEgMDAwMDAgbiAKdHJhaWxlcgo8PCAvU2l6ZSA2IC9Sb290IDEgMCBS
+ID4+CnN0YXJ0eHJlZgo0MTEKJSVFT0YK
+--mix36--

@@ -1,0 +1,310 @@
+[
+  {
+    "file": "mail_01.eml",
+    "label": "benign",
+    "category": "business",
+    "title": "Sales report saved as a web page",
+    "notes": "A harmless HTML file with a small script, exported from a report tool."
+  },
+  {
+    "file": "mail_02.eml",
+    "label": "phishing",
+    "category": "html smuggling",
+    "title": "Account statement page that builds a file",
+    "notes": "The attached page assembles a download by itself. The data is harmless words."
+  },
+  {
+    "file": "mail_03.eml",
+    "label": "phishing",
+    "category": "business email compromise",
+    "title": "Overdue invoice with a program named like a PDF",
+    "notes": "Passes SPF, DKIM and DMARC because the scammer owns the domain."
+  },
+  {
+    "file": "mail_04.eml",
+    "label": "benign",
+    "category": "marketing",
+    "title": "Coffee shop sale through a mailing service",
+    "notes": "Bounces go to the mailing service and every link is a tracking link."
+  },
+  {
+    "file": "mail_05.eml",
+    "label": "benign",
+    "category": "marketing",
+    "title": "Voucher from a small shop without its own signature",
+    "notes": "Signed only by the mailing service, so DKIM does not match the sender."
+  },
+  {
+    "file": "mail_06.eml",
+    "label": "phishing",
+    "category": "disguised attachment",
+    "title": "Payment receipt that is really a program",
+    "notes": "The name says PDF but the first bytes are those of a Windows program."
+  },
+  {
+    "file": "mail_07.eml",
+    "label": "benign",
+    "category": "security advisory",
+    "title": "GCash reminder about scams",
+    "notes": "A genuine style of warning that names the same secrets a scammer asks for."
+  },
+  {
+    "file": "mail_08.eml",
+    "label": "phishing",
+    "category": "business email compromise",
+    "title": "Price list workbook with macros",
+    "notes": "Passes every authentication check. Only the attachment type stands out."
+  },
+  {
+    "file": "mail_09.eml",
+    "label": "phishing",
+    "category": "business email compromise",
+    "title": "Supplier asks to change the bank account",
+    "notes": "Plain words, no link, no file, all checks pass. Hard to catch with fixed rules."
+  },
+  {
+    "file": "mail_10.eml",
+    "label": "benign",
+    "category": "security advisory",
+    "title": "BDO reminder about fake emails",
+    "notes": "Describes phishing in detail, including threats and links."
+  },
+  {
+    "file": "mail_11.eml",
+    "label": "phishing",
+    "category": "business email compromise",
+    "title": "Boss asks for gift cards",
+    "notes": "Sent from a free mailbox with a manager's name. No link or file."
+  },
+  {
+    "file": "mail_12.eml",
+    "label": "benign",
+    "category": "forwarded",
+    "title": "Alumni address that forwards to a personal inbox",
+    "notes": "SPF and DKIM break on the way. The receiving server trusts the ARC chain."
+  },
+  {
+    "file": "mail_13.eml",
+    "label": "benign",
+    "category": "mailing list",
+    "title": "Question on a programming mailing list",
+    "notes": "The list adds a footer, which breaks the original signature."
+  },
+  {
+    "file": "mail_14.eml",
+    "label": "benign",
+    "category": "filipino",
+    "title": "Timesheet reminder from the office",
+    "notes": "Everyday office Tagalog with a deadline."
+  },
+  {
+    "file": "mail_15.eml",
+    "label": "phishing",
+    "category": "quishing",
+    "title": "GCash QR code for account upgrade",
+    "notes": "The link exists only inside the QR picture."
+  },
+  {
+    "file": "mail_16.eml",
+    "label": "phishing",
+    "category": "form host lure",
+    "title": "Mailbox full, update on an online form",
+    "notes": "Uses a real form service with an address that cannot exist."
+  },
+  {
+    "file": "mail_17.eml",
+    "label": "benign",
+    "category": "receipt",
+    "title": "Ride receipt from Grab",
+    "notes": "An everyday receipt that names a brand on its own domain."
+  },
+  {
+    "file": "mail_18.eml",
+    "label": "phishing",
+    "category": "form host lure",
+    "title": "BPI sign-in page on a free web host",
+    "notes": "Free website hosting used for a bank lure. The address cannot be registered."
+  },
+  {
+    "file": "mail_19.eml",
+    "label": "benign",
+    "category": "account notice",
+    "title": "Password reset the user asked for",
+    "notes": "Has a link, a time limit and the word password, all for a good reason."
+  },
+  {
+    "file": "mail_20.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "Taglish GCash account lock",
+    "notes": "Mixed Tagalog and English, as many real scam messages are."
+  },
+  {
+    "file": "mail_21.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "LBC parcel on hold",
+    "notes": "Small redelivery fee lure."
+  },
+  {
+    "file": "mail_22.eml",
+    "label": "benign",
+    "category": "newsletter",
+    "title": "Home and travel newsletter",
+    "notes": "Uses smart, globe, grab and maya as ordinary words."
+  },
+  {
+    "file": "mail_23.eml",
+    "label": "benign",
+    "category": "personal",
+    "title": "A friend named Maya",
+    "notes": "The sender's first name is also a wallet brand."
+  },
+  {
+    "file": "mail_24.eml",
+    "label": "benign",
+    "category": "calendar",
+    "title": "Meeting invitation",
+    "notes": "A calendar file sent by a coworker."
+  },
+  {
+    "file": "mail_25.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "Pag-IBIG MP2 dividend release",
+    "notes": "Government savings program used as bait."
+  },
+  {
+    "file": "mail_26.eml",
+    "label": "phishing",
+    "category": "lookalike link",
+    "title": "Landbank link with a swapped letter",
+    "notes": "One letter in the link is Cyrillic and only looks like the Latin one."
+  },
+  {
+    "file": "mail_27.eml",
+    "label": "benign",
+    "category": "event",
+    "title": "Concert poster with a QR code",
+    "notes": "The QR code opens the organizer's own site."
+  },
+  {
+    "file": "mail_28.eml",
+    "label": "benign",
+    "category": "form host",
+    "title": "Class survey on an online form",
+    "notes": "Teachers use the same form service that scammers abuse."
+  },
+  {
+    "file": "mail_29.eml",
+    "label": "phishing",
+    "category": "free mailbox brand",
+    "title": "BDO customer care on a Gmail address",
+    "notes": "Passes all checks for Gmail. The name claims to be a bank. No link."
+  },
+  {
+    "file": "mail_30.eml",
+    "label": "phishing",
+    "category": "disguised attachment",
+    "title": "Purchase order in a disk image",
+    "notes": "Disk images are used to slip files past mail filters."
+  },
+  {
+    "file": "mail_31.eml",
+    "label": "benign",
+    "category": "business",
+    "title": "Meeting minutes in Word",
+    "notes": "An ordinary .docx between coworkers."
+  },
+  {
+    "file": "mail_32.eml",
+    "label": "phishing",
+    "category": "disguised attachment",
+    "title": "Scanned document that is a shortcut",
+    "notes": "A Windows shortcut can start other programs. This one is only a header and words."
+  },
+  {
+    "file": "mail_33.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "Globe points about to expire",
+    "notes": "Telco rewards lure, usually sent as a text message as well."
+  },
+  {
+    "file": "mail_34.eml",
+    "label": "benign",
+    "category": "account notice",
+    "title": "One-time code the user asked for",
+    "notes": "Shops really do send codes like this."
+  },
+  {
+    "file": "mail_35.eml",
+    "label": "benign",
+    "category": "account notice",
+    "title": "Electric bill with a disconnection reminder",
+    "notes": "A real bill can sound like a threat."
+  },
+  {
+    "file": "mail_36.eml",
+    "label": "benign",
+    "category": "business",
+    "title": "Monthly invoice as a PDF",
+    "notes": "A normal bill from a supplier, with payment details."
+  },
+  {
+    "file": "mail_37.eml",
+    "label": "phishing",
+    "category": "ordinary lure",
+    "title": "Missed voicemail",
+    "notes": "Little text, one link, all checks pass."
+  },
+  {
+    "file": "mail_38.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "Taglish Shopee raffle prize",
+    "notes": "A prize lure that asks for a small fee first."
+  },
+  {
+    "file": "mail_39.eml",
+    "label": "phishing",
+    "category": "ordinary lure",
+    "title": "Shared document",
+    "notes": "Looks like a normal sharing notice. Hard to tell apart by rules."
+  },
+  {
+    "file": "mail_40.eml",
+    "label": "benign",
+    "category": "filipino",
+    "title": "Homeowners' meeting and dues",
+    "notes": "Neutral Filipino with a payment reminder."
+  },
+  {
+    "file": "mail_41.eml",
+    "label": "phishing",
+    "category": "philippine brand",
+    "title": "SSS salary loan approval",
+    "notes": "The link is a bare number address."
+  },
+  {
+    "file": "mail_42.eml",
+    "label": "phishing",
+    "category": "ordinary lure",
+    "title": "Work from home offer",
+    "notes": "Recruitment scam with no link or file, only a chat contact."
+  },
+  {
+    "file": "mail_43.eml",
+    "label": "benign",
+    "category": "filipino",
+    "title": "Family plans and sharing costs",
+    "notes": "Relatives do talk about GCash and sending money."
+  },
+  {
+    "file": "mail_44.eml",
+    "label": "phishing",
+    "category": "credential form",
+    "title": "Streaming payment failed, with a form inside",
+    "notes": "The email itself contains a form that asks for a password and card number."
+  }
+]

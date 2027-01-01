@@ -1,0 +1,76 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  test:
+    name: Python ${{ matrix.python-version }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 15
+    strategy:
+      fail-fast: false
+      matrix:
+        # 3.9 is the oldest supported version. The live app runs on 3.14.
+        python-version: ["3.10", "3.11", "3.12", "3.13", "3.14"]
+        os: [ubuntu-latest]
+        include:
+          # Newer Ubuntu images no longer offer Python 3.9.
+          - python-version: "3.9"
+            os: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: |
+          python -m pip install --upgrade pip
+          python -m pip install -e ".[dev,all]"
+      - name: Lint
+        run: ruff check .
+      - name: Format
+        run: ruff format --check .
+      - name: Types
+        run: mypy src/
+      - name: Tests
+        run: pytest
+      - name: Benchmark
+        run: python scripts/benchmark.py
+
+  core-only:
+    name: Without optional packages
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+          cache-dependency-path: pyproject.toml
+      - name: Install
+        run: python -m pip install -e .
+      - name: Check the samples
+        run: |
+          phishing-checker samples/*.eml
+          phishing-checker samples/05_legitimate_newsletter.eml --fail-on medium
+          phishing-checker - --lang tl --redact < samples/01_gcash_verification.eml
+      - name: A High result sets the exit code
+        run: |
+          code=0
+          phishing-checker samples/01_gcash_verification.eml --fail-on high || code=$?
+          test "$code" -eq 1
+      - name: Benchmark says that QR support is missing
+        run: python scripts/benchmark.py | grep "QR support is missing"

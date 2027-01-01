@@ -1,0 +1,40 @@
+Return-Path: <bounce-mc.us21_10042.77120-reader=example.net@mail77.sendservice.example.org>
+Received: from mail77.sendservice.example.org (mail77.sendservice.example.org [198.51.100.77]) by mx.example.net with ESMTPS id MAIL04; Mon, 09 Nov 2026 17:00:03 +0800
+Authentication-Results: mx.example.net; spf=pass smtp.mailfrom=mail77.sendservice.example.org; dkim=pass header.d=kapenorte.example.com; dmarc=pass header.from=kapenorte.example.com
+From: "Kape Norte" <hello@kapenorte.example.com>
+Reply-To: <hello@kapenorte.example.com>
+To: Sample Reader <reader@example.net>
+Subject: Last chance: 50% off ends tonight!
+Date: Mon, 09 Nov 2026 17:00:00 +0800
+Message-ID: <202611091700.04@kapenorte.example.com>
+List-Unsubscribe: <https://kapenorte.sendservice.example.org/unsubscribe?u=1f0a>
+Precedence: bulk
+X-Synthetic-Sample: yes
+X-Synthetic-Note: Made up for testing. Never sent.
+MIME-Version: 1.0
+Content-Type: multipart/alternative; boundary="alt04"
+
+--alt04
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+LAST CHANCE! 50% off all beans ends tonight at 11:59 PM.
+
+Hurry, stocks are limited. Shop now:
+https://kapenorte.sendservice.example.org/track/click?u=1f0a&id=77120&e=c31
+
+You are receiving this because you signed up at our Baguio store.
+Unsubscribe: https://kapenorte.sendservice.example.org/unsubscribe?u=1f0a
+--alt04
+Content-Type: text/html; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+
+<html><body>
+<h1>LAST CHANCE! 50% off all beans ends tonight</h1>
+<p>Hurry, stocks are limited.</p>
+<p><a href="https://kapenorte.sendservice.example.org/track/click?u=1f0a&amp;id=77120">
+Shop now</a></p>
+<p>You are receiving this because you signed up at our Baguio store.
+<a href="https://kapenorte.sendservice.example.org/unsubscribe?u=1f0a">Unsubscribe</a></p>
+</body></html>
+--alt04--
